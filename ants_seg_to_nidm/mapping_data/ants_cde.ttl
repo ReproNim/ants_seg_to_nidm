@@ -1,10 +1,8 @@
 @prefix ants: <http://stnava.github.io/ANTs/> .
 @prefix ilx: <http://uri.interlex.org/base/ilx_> .
 @prefix nidm: <http://purl.org/nidash/nidm#> .
-@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix uberon: <http://purl.obolibrary.org/obo/UBERON_> .
-@prefix xml: <http://www.w3.org/XML/1998/namespace> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 ants:ants_000001 a ants:DataElement ;
@@ -14,7 +12,7 @@ ants:ants_000001 a ants:DataElement ;
     ants:structure "Brain" .
 
 ants:ants_000002 a ants:DataElement ;
-    rdfs:label "BVOL (mm^3)" ;
+    rdfs:label "BVOL: brain volume from the brain extraction mask (mm^3)" ;
     nidm:datumType ilx:0738276 ;
     nidm:hasUnit "mm^3" ;
     nidm:isAbout uberon:0000955 ;
@@ -60,6 +58,8 @@ ants:ants_000006 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Left-Lateral-Ventricle" ;
     ants:structure_id 4 ;
+    ants:structure_id_freesurfer 4 ;
+    ants:structure_id_neuromorphometrics 52 ;
     ants:unit "voxel" .
 
 ants:ants_000007 a ants:DataElement ;
@@ -72,6 +72,8 @@ ants:ants_000007 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Left-Lateral-Ventricle" ;
     ants:structure_id 4 ;
+    ants:structure_id_freesurfer 4 ;
+    ants:structure_id_neuromorphometrics 52 ;
     ants:unit "mm^3" .
 
 ants:ants_000008 a ants:DataElement ;
@@ -84,6 +86,8 @@ ants:ants_000008 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Left-Lateral-Ventricle" ;
     ants:structure_id 4 ;
+    ants:structure_id_freesurfer 4 ;
+    ants:structure_id_neuromorphometrics 52 ;
     ants:unit "mm^2" .
 
 ants:ants_000009 a ants:DataElement ;
@@ -96,6 +100,8 @@ ants:ants_000009 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Left-Inf-Lat-Vent" ;
     ants:structure_id 5 ;
+    ants:structure_id_freesurfer 5 ;
+    ants:structure_id_neuromorphometrics 50 ;
     ants:unit "voxel" .
 
 ants:ants_000010 a ants:DataElement ;
@@ -108,6 +114,8 @@ ants:ants_000010 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Left-Inf-Lat-Vent" ;
     ants:structure_id 5 ;
+    ants:structure_id_freesurfer 5 ;
+    ants:structure_id_neuromorphometrics 50 ;
     ants:unit "mm^3" .
 
 ants:ants_000011 a ants:DataElement ;
@@ -120,6 +128,8 @@ ants:ants_000011 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Left-Inf-Lat-Vent" ;
     ants:structure_id 5 ;
+    ants:structure_id_freesurfer 5 ;
+    ants:structure_id_neuromorphometrics 50 ;
     ants:unit "mm^2" .
 
 ants:ants_000012 a ants:DataElement ;
@@ -131,6 +141,8 @@ ants:ants_000012 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Left-Cerebellum-Exterior" ;
     ants:structure_id 6 ;
+    ants:structure_id_freesurfer 6 ;
+    ants:structure_id_neuromorphometrics 39 ;
     ants:unit "voxel" .
 
 ants:ants_000013 a ants:DataElement ;
@@ -142,6 +154,8 @@ ants:ants_000013 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Left-Cerebellum-Exterior" ;
     ants:structure_id 6 ;
+    ants:structure_id_freesurfer 6 ;
+    ants:structure_id_neuromorphometrics 39 ;
     ants:unit "mm^3" .
 
 ants:ants_000014 a ants:DataElement ;
@@ -153,6 +167,8 @@ ants:ants_000014 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Left-Cerebellum-Exterior" ;
     ants:structure_id 6 ;
+    ants:structure_id_freesurfer 6 ;
+    ants:structure_id_neuromorphometrics 39 ;
     ants:unit "mm^2" .
 
 ants:ants_000015 a ants:DataElement ;
@@ -165,6 +181,8 @@ ants:ants_000015 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Left-Cerebellum-White-Matter" ;
     ants:structure_id 7 ;
+    ants:structure_id_freesurfer 7 ;
+    ants:structure_id_neuromorphometrics 41 ;
     ants:unit "voxel" .
 
 ants:ants_000016 a ants:DataElement ;
@@ -177,6 +195,8 @@ ants:ants_000016 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Left-Cerebellum-White-Matter" ;
     ants:structure_id 7 ;
+    ants:structure_id_freesurfer 7 ;
+    ants:structure_id_neuromorphometrics 41 ;
     ants:unit "mm^3" .
 
 ants:ants_000017 a ants:DataElement ;
@@ -189,6 +209,8 @@ ants:ants_000017 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Left-Cerebellum-White-Matter" ;
     ants:structure_id 7 ;
+    ants:structure_id_freesurfer 7 ;
+    ants:structure_id_neuromorphometrics 41 ;
     ants:unit "mm^2" .
 
 ants:ants_000018 a ants:DataElement ;
@@ -201,6 +223,8 @@ ants:ants_000018 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Left-Thalamus-Proper" ;
     ants:structure_id 10 ;
+    ants:structure_id_freesurfer 10 ;
+    ants:structure_id_neuromorphometrics 60 ;
     ants:unit "voxel" .
 
 ants:ants_000019 a ants:DataElement ;
@@ -213,6 +237,8 @@ ants:ants_000019 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Left-Thalamus-Proper" ;
     ants:structure_id 10 ;
+    ants:structure_id_freesurfer 10 ;
+    ants:structure_id_neuromorphometrics 60 ;
     ants:unit "mm^3" .
 
 ants:ants_000020 a ants:DataElement ;
@@ -225,6 +251,8 @@ ants:ants_000020 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Left-Thalamus-Proper" ;
     ants:structure_id 10 ;
+    ants:structure_id_freesurfer 10 ;
+    ants:structure_id_neuromorphometrics 60 ;
     ants:unit "mm^2" .
 
 ants:ants_000021 a ants:DataElement ;
@@ -237,6 +265,8 @@ ants:ants_000021 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Left-Caudate" ;
     ants:structure_id 11 ;
+    ants:structure_id_freesurfer 11 ;
+    ants:structure_id_neuromorphometrics 37 ;
     ants:unit "voxel" .
 
 ants:ants_000022 a ants:DataElement ;
@@ -249,6 +279,8 @@ ants:ants_000022 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Left-Caudate" ;
     ants:structure_id 11 ;
+    ants:structure_id_freesurfer 11 ;
+    ants:structure_id_neuromorphometrics 37 ;
     ants:unit "mm^3" .
 
 ants:ants_000023 a ants:DataElement ;
@@ -261,6 +293,8 @@ ants:ants_000023 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Left-Caudate" ;
     ants:structure_id 11 ;
+    ants:structure_id_freesurfer 11 ;
+    ants:structure_id_neuromorphometrics 37 ;
     ants:unit "mm^2" .
 
 ants:ants_000024 a ants:DataElement ;
@@ -273,6 +307,8 @@ ants:ants_000024 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Left-Putamen" ;
     ants:structure_id 12 ;
+    ants:structure_id_freesurfer 12 ;
+    ants:structure_id_neuromorphometrics 58 ;
     ants:unit "voxel" .
 
 ants:ants_000025 a ants:DataElement ;
@@ -285,6 +321,8 @@ ants:ants_000025 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Left-Putamen" ;
     ants:structure_id 12 ;
+    ants:structure_id_freesurfer 12 ;
+    ants:structure_id_neuromorphometrics 58 ;
     ants:unit "mm^3" .
 
 ants:ants_000026 a ants:DataElement ;
@@ -297,6 +335,8 @@ ants:ants_000026 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Left-Putamen" ;
     ants:structure_id 12 ;
+    ants:structure_id_freesurfer 12 ;
+    ants:structure_id_neuromorphometrics 58 ;
     ants:unit "mm^2" .
 
 ants:ants_000027 a ants:DataElement ;
@@ -309,6 +349,8 @@ ants:ants_000027 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Left-Pallidum" ;
     ants:structure_id 13 ;
+    ants:structure_id_freesurfer 13 ;
+    ants:structure_id_neuromorphometrics 56 ;
     ants:unit "voxel" .
 
 ants:ants_000028 a ants:DataElement ;
@@ -321,6 +363,8 @@ ants:ants_000028 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Left-Pallidum" ;
     ants:structure_id 13 ;
+    ants:structure_id_freesurfer 13 ;
+    ants:structure_id_neuromorphometrics 56 ;
     ants:unit "mm^3" .
 
 ants:ants_000029 a ants:DataElement ;
@@ -333,6 +377,8 @@ ants:ants_000029 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Left-Pallidum" ;
     ants:structure_id 13 ;
+    ants:structure_id_freesurfer 13 ;
+    ants:structure_id_neuromorphometrics 56 ;
     ants:unit "mm^2" .
 
 ants:ants_000030 a ants:DataElement ;
@@ -344,6 +390,8 @@ ants:ants_000030 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "3rd-Ventricle" ;
     ants:structure_id 14 ;
+    ants:structure_id_freesurfer 14 ;
+    ants:structure_id_neuromorphometrics 4 ;
     ants:unit "voxel" .
 
 ants:ants_000031 a ants:DataElement ;
@@ -355,6 +403,8 @@ ants:ants_000031 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "3rd-Ventricle" ;
     ants:structure_id 14 ;
+    ants:structure_id_freesurfer 14 ;
+    ants:structure_id_neuromorphometrics 4 ;
     ants:unit "mm^3" .
 
 ants:ants_000032 a ants:DataElement ;
@@ -366,6 +416,8 @@ ants:ants_000032 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "3rd-Ventricle" ;
     ants:structure_id 14 ;
+    ants:structure_id_freesurfer 14 ;
+    ants:structure_id_neuromorphometrics 4 ;
     ants:unit "mm^2" .
 
 ants:ants_000033 a ants:DataElement ;
@@ -377,6 +429,8 @@ ants:ants_000033 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "4th-Ventricle" ;
     ants:structure_id 15 ;
+    ants:structure_id_freesurfer 15 ;
+    ants:structure_id_neuromorphometrics 11 ;
     ants:unit "voxel" .
 
 ants:ants_000034 a ants:DataElement ;
@@ -388,6 +442,8 @@ ants:ants_000034 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "4th-Ventricle" ;
     ants:structure_id 15 ;
+    ants:structure_id_freesurfer 15 ;
+    ants:structure_id_neuromorphometrics 11 ;
     ants:unit "mm^3" .
 
 ants:ants_000035 a ants:DataElement ;
@@ -399,6 +455,8 @@ ants:ants_000035 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "4th-Ventricle" ;
     ants:structure_id 15 ;
+    ants:structure_id_freesurfer 15 ;
+    ants:structure_id_neuromorphometrics 11 ;
     ants:unit "mm^2" .
 
 ants:ants_000036 a ants:DataElement ;
@@ -410,6 +468,8 @@ ants:ants_000036 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Brain-Stem" ;
     ants:structure_id 16 ;
+    ants:structure_id_freesurfer 16 ;
+    ants:structure_id_neuromorphometrics 35 ;
     ants:unit "voxel" .
 
 ants:ants_000037 a ants:DataElement ;
@@ -421,6 +481,8 @@ ants:ants_000037 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Brain-Stem" ;
     ants:structure_id 16 ;
+    ants:structure_id_freesurfer 16 ;
+    ants:structure_id_neuromorphometrics 35 ;
     ants:unit "mm^3" .
 
 ants:ants_000038 a ants:DataElement ;
@@ -432,6 +494,8 @@ ants:ants_000038 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Brain-Stem" ;
     ants:structure_id 16 ;
+    ants:structure_id_freesurfer 16 ;
+    ants:structure_id_neuromorphometrics 35 ;
     ants:unit "mm^2" .
 
 ants:ants_000039 a ants:DataElement ;
@@ -444,6 +508,8 @@ ants:ants_000039 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Left-Hippocampus" ;
     ants:structure_id 17 ;
+    ants:structure_id_freesurfer 17 ;
+    ants:structure_id_neuromorphometrics 48 ;
     ants:unit "voxel" .
 
 ants:ants_000040 a ants:DataElement ;
@@ -456,6 +522,8 @@ ants:ants_000040 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Left-Hippocampus" ;
     ants:structure_id 17 ;
+    ants:structure_id_freesurfer 17 ;
+    ants:structure_id_neuromorphometrics 48 ;
     ants:unit "mm^3" .
 
 ants:ants_000041 a ants:DataElement ;
@@ -468,6 +536,8 @@ ants:ants_000041 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Left-Hippocampus" ;
     ants:structure_id 17 ;
+    ants:structure_id_freesurfer 17 ;
+    ants:structure_id_neuromorphometrics 48 ;
     ants:unit "mm^2" .
 
 ants:ants_000042 a ants:DataElement ;
@@ -480,6 +550,8 @@ ants:ants_000042 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Left-Amygdala" ;
     ants:structure_id 18 ;
+    ants:structure_id_freesurfer 18 ;
+    ants:structure_id_neuromorphometrics 32 ;
     ants:unit "voxel" .
 
 ants:ants_000043 a ants:DataElement ;
@@ -492,6 +564,8 @@ ants:ants_000043 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Left-Amygdala" ;
     ants:structure_id 18 ;
+    ants:structure_id_freesurfer 18 ;
+    ants:structure_id_neuromorphometrics 32 ;
     ants:unit "mm^3" .
 
 ants:ants_000044 a ants:DataElement ;
@@ -504,6 +578,8 @@ ants:ants_000044 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Left-Amygdala" ;
     ants:structure_id 18 ;
+    ants:structure_id_freesurfer 18 ;
+    ants:structure_id_neuromorphometrics 32 ;
     ants:unit "mm^2" .
 
 ants:ants_000045 a ants:DataElement ;
@@ -515,6 +591,8 @@ ants:ants_000045 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "CSF" ;
     ants:structure_id 24 ;
+    ants:structure_id_freesurfer 24 ;
+    ants:structure_id_neuromorphometrics 46 ;
     ants:unit "voxel" .
 
 ants:ants_000046 a ants:DataElement ;
@@ -537,6 +615,8 @@ ants:ants_000047 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "CSF" ;
     ants:structure_id 24 ;
+    ants:structure_id_freesurfer 24 ;
+    ants:structure_id_neuromorphometrics 46 ;
     ants:unit "mm^2" .
 
 ants:ants_000048 a ants:DataElement ;
@@ -549,6 +629,8 @@ ants:ants_000048 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Left-Accumbens-area" ;
     ants:structure_id 26 ;
+    ants:structure_id_freesurfer 26 ;
+    ants:structure_id_neuromorphometrics 30 ;
     ants:unit "voxel" .
 
 ants:ants_000049 a ants:DataElement ;
@@ -561,6 +643,8 @@ ants:ants_000049 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Left-Accumbens-area" ;
     ants:structure_id 26 ;
+    ants:structure_id_freesurfer 26 ;
+    ants:structure_id_neuromorphometrics 30 ;
     ants:unit "mm^3" .
 
 ants:ants_000050 a ants:DataElement ;
@@ -573,6 +657,8 @@ ants:ants_000050 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Left-Accumbens-area" ;
     ants:structure_id 26 ;
+    ants:structure_id_freesurfer 26 ;
+    ants:structure_id_neuromorphometrics 30 ;
     ants:unit "mm^2" .
 
 ants:ants_000051 a ants:DataElement ;
@@ -584,6 +670,8 @@ ants:ants_000051 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Left-VentralDC" ;
     ants:structure_id 28 ;
+    ants:structure_id_freesurfer 28 ;
+    ants:structure_id_neuromorphometrics 62 ;
     ants:unit "voxel" .
 
 ants:ants_000052 a ants:DataElement ;
@@ -595,6 +683,8 @@ ants:ants_000052 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Left-VentralDC" ;
     ants:structure_id 28 ;
+    ants:structure_id_freesurfer 28 ;
+    ants:structure_id_neuromorphometrics 62 ;
     ants:unit "mm^3" .
 
 ants:ants_000053 a ants:DataElement ;
@@ -606,6 +696,8 @@ ants:ants_000053 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Left-VentralDC" ;
     ants:structure_id 28 ;
+    ants:structure_id_freesurfer 28 ;
+    ants:structure_id_neuromorphometrics 62 ;
     ants:unit "mm^2" .
 
 ants:ants_000054 a ants:DataElement ;
@@ -618,6 +710,8 @@ ants:ants_000054 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Left-vessel" ;
     ants:structure_id 30 ;
+    ants:structure_id_freesurfer 30 ;
+    ants:structure_id_neuromorphometrics 64 ;
     ants:unit "voxel" .
 
 ants:ants_000055 a ants:DataElement ;
@@ -630,6 +724,8 @@ ants:ants_000055 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Left-vessel" ;
     ants:structure_id 30 ;
+    ants:structure_id_freesurfer 30 ;
+    ants:structure_id_neuromorphometrics 64 ;
     ants:unit "mm^3" .
 
 ants:ants_000056 a ants:DataElement ;
@@ -642,6 +738,8 @@ ants:ants_000056 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Left-vessel" ;
     ants:structure_id 30 ;
+    ants:structure_id_freesurfer 30 ;
+    ants:structure_id_neuromorphometrics 64 ;
     ants:unit "mm^2" .
 
 ants:ants_000057 a ants:DataElement ;
@@ -654,6 +752,8 @@ ants:ants_000057 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Right-Lateral-Ventricle" ;
     ants:structure_id 43 ;
+    ants:structure_id_freesurfer 43 ;
+    ants:structure_id_neuromorphometrics 51 ;
     ants:unit "voxel" .
 
 ants:ants_000058 a ants:DataElement ;
@@ -666,6 +766,8 @@ ants:ants_000058 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Right-Lateral-Ventricle" ;
     ants:structure_id 43 ;
+    ants:structure_id_freesurfer 43 ;
+    ants:structure_id_neuromorphometrics 51 ;
     ants:unit "mm^3" .
 
 ants:ants_000059 a ants:DataElement ;
@@ -678,6 +780,8 @@ ants:ants_000059 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Right-Lateral-Ventricle" ;
     ants:structure_id 43 ;
+    ants:structure_id_freesurfer 43 ;
+    ants:structure_id_neuromorphometrics 51 ;
     ants:unit "mm^2" .
 
 ants:ants_000060 a ants:DataElement ;
@@ -690,6 +794,8 @@ ants:ants_000060 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Right-Inf-Lat-Vent" ;
     ants:structure_id 44 ;
+    ants:structure_id_freesurfer 44 ;
+    ants:structure_id_neuromorphometrics 49 ;
     ants:unit "voxel" .
 
 ants:ants_000061 a ants:DataElement ;
@@ -702,6 +808,8 @@ ants:ants_000061 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Right-Inf-Lat-Vent" ;
     ants:structure_id 44 ;
+    ants:structure_id_freesurfer 44 ;
+    ants:structure_id_neuromorphometrics 49 ;
     ants:unit "mm^3" .
 
 ants:ants_000062 a ants:DataElement ;
@@ -714,6 +822,8 @@ ants:ants_000062 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Right-Inf-Lat-Vent" ;
     ants:structure_id 44 ;
+    ants:structure_id_freesurfer 44 ;
+    ants:structure_id_neuromorphometrics 49 ;
     ants:unit "mm^2" .
 
 ants:ants_000063 a ants:DataElement ;
@@ -725,6 +835,8 @@ ants:ants_000063 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Right-Cerebellum-Exterior" ;
     ants:structure_id 45 ;
+    ants:structure_id_freesurfer 45 ;
+    ants:structure_id_neuromorphometrics 38 ;
     ants:unit "voxel" .
 
 ants:ants_000064 a ants:DataElement ;
@@ -736,6 +848,8 @@ ants:ants_000064 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Right-Cerebellum-Exterior" ;
     ants:structure_id 45 ;
+    ants:structure_id_freesurfer 45 ;
+    ants:structure_id_neuromorphometrics 38 ;
     ants:unit "mm^3" .
 
 ants:ants_000065 a ants:DataElement ;
@@ -747,6 +861,8 @@ ants:ants_000065 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Right-Cerebellum-Exterior" ;
     ants:structure_id 45 ;
+    ants:structure_id_freesurfer 45 ;
+    ants:structure_id_neuromorphometrics 38 ;
     ants:unit "mm^2" .
 
 ants:ants_000066 a ants:DataElement ;
@@ -759,6 +875,8 @@ ants:ants_000066 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Right-Cerebellum-White-Matter" ;
     ants:structure_id 46 ;
+    ants:structure_id_freesurfer 46 ;
+    ants:structure_id_neuromorphometrics 40 ;
     ants:unit "voxel" .
 
 ants:ants_000067 a ants:DataElement ;
@@ -771,6 +889,8 @@ ants:ants_000067 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Right-Cerebellum-White-Matter" ;
     ants:structure_id 46 ;
+    ants:structure_id_freesurfer 46 ;
+    ants:structure_id_neuromorphometrics 40 ;
     ants:unit "mm^3" .
 
 ants:ants_000068 a ants:DataElement ;
@@ -783,6 +903,8 @@ ants:ants_000068 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Right-Cerebellum-White-Matter" ;
     ants:structure_id 46 ;
+    ants:structure_id_freesurfer 46 ;
+    ants:structure_id_neuromorphometrics 40 ;
     ants:unit "mm^2" .
 
 ants:ants_000069 a ants:DataElement ;
@@ -795,6 +917,8 @@ ants:ants_000069 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Right-Thalamus-Proper" ;
     ants:structure_id 49 ;
+    ants:structure_id_freesurfer 49 ;
+    ants:structure_id_neuromorphometrics 59 ;
     ants:unit "voxel" .
 
 ants:ants_000070 a ants:DataElement ;
@@ -807,6 +931,8 @@ ants:ants_000070 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Right-Thalamus-Proper" ;
     ants:structure_id 49 ;
+    ants:structure_id_freesurfer 49 ;
+    ants:structure_id_neuromorphometrics 59 ;
     ants:unit "mm^3" .
 
 ants:ants_000071 a ants:DataElement ;
@@ -819,6 +945,8 @@ ants:ants_000071 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Right-Thalamus-Proper" ;
     ants:structure_id 49 ;
+    ants:structure_id_freesurfer 49 ;
+    ants:structure_id_neuromorphometrics 59 ;
     ants:unit "mm^2" .
 
 ants:ants_000072 a ants:DataElement ;
@@ -831,6 +959,8 @@ ants:ants_000072 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Right-Caudate" ;
     ants:structure_id 50 ;
+    ants:structure_id_freesurfer 50 ;
+    ants:structure_id_neuromorphometrics 36 ;
     ants:unit "voxel" .
 
 ants:ants_000073 a ants:DataElement ;
@@ -843,6 +973,8 @@ ants:ants_000073 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Right-Caudate" ;
     ants:structure_id 50 ;
+    ants:structure_id_freesurfer 50 ;
+    ants:structure_id_neuromorphometrics 36 ;
     ants:unit "mm^3" .
 
 ants:ants_000074 a ants:DataElement ;
@@ -855,6 +987,8 @@ ants:ants_000074 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Right-Caudate" ;
     ants:structure_id 50 ;
+    ants:structure_id_freesurfer 50 ;
+    ants:structure_id_neuromorphometrics 36 ;
     ants:unit "mm^2" .
 
 ants:ants_000075 a ants:DataElement ;
@@ -867,6 +1001,8 @@ ants:ants_000075 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Right-Putamen" ;
     ants:structure_id 51 ;
+    ants:structure_id_freesurfer 51 ;
+    ants:structure_id_neuromorphometrics 57 ;
     ants:unit "voxel" .
 
 ants:ants_000076 a ants:DataElement ;
@@ -879,6 +1015,8 @@ ants:ants_000076 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Right-Putamen" ;
     ants:structure_id 51 ;
+    ants:structure_id_freesurfer 51 ;
+    ants:structure_id_neuromorphometrics 57 ;
     ants:unit "mm^3" .
 
 ants:ants_000077 a ants:DataElement ;
@@ -891,6 +1029,8 @@ ants:ants_000077 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Right-Putamen" ;
     ants:structure_id 51 ;
+    ants:structure_id_freesurfer 51 ;
+    ants:structure_id_neuromorphometrics 57 ;
     ants:unit "mm^2" .
 
 ants:ants_000078 a ants:DataElement ;
@@ -903,6 +1043,8 @@ ants:ants_000078 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Right-Pallidum" ;
     ants:structure_id 52 ;
+    ants:structure_id_freesurfer 52 ;
+    ants:structure_id_neuromorphometrics 55 ;
     ants:unit "voxel" .
 
 ants:ants_000079 a ants:DataElement ;
@@ -915,6 +1057,8 @@ ants:ants_000079 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Right-Pallidum" ;
     ants:structure_id 52 ;
+    ants:structure_id_freesurfer 52 ;
+    ants:structure_id_neuromorphometrics 55 ;
     ants:unit "mm^3" .
 
 ants:ants_000080 a ants:DataElement ;
@@ -927,6 +1071,8 @@ ants:ants_000080 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Right-Pallidum" ;
     ants:structure_id 52 ;
+    ants:structure_id_freesurfer 52 ;
+    ants:structure_id_neuromorphometrics 55 ;
     ants:unit "mm^2" .
 
 ants:ants_000081 a ants:DataElement ;
@@ -939,6 +1085,8 @@ ants:ants_000081 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Right-Hippocampus" ;
     ants:structure_id 53 ;
+    ants:structure_id_freesurfer 53 ;
+    ants:structure_id_neuromorphometrics 47 ;
     ants:unit "voxel" .
 
 ants:ants_000082 a ants:DataElement ;
@@ -951,6 +1099,8 @@ ants:ants_000082 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Right-Hippocampus" ;
     ants:structure_id 53 ;
+    ants:structure_id_freesurfer 53 ;
+    ants:structure_id_neuromorphometrics 47 ;
     ants:unit "mm^3" .
 
 ants:ants_000083 a ants:DataElement ;
@@ -963,6 +1113,8 @@ ants:ants_000083 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Right-Hippocampus" ;
     ants:structure_id 53 ;
+    ants:structure_id_freesurfer 53 ;
+    ants:structure_id_neuromorphometrics 47 ;
     ants:unit "mm^2" .
 
 ants:ants_000084 a ants:DataElement ;
@@ -975,6 +1127,8 @@ ants:ants_000084 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Right-Amygdala" ;
     ants:structure_id 54 ;
+    ants:structure_id_freesurfer 54 ;
+    ants:structure_id_neuromorphometrics 31 ;
     ants:unit "voxel" .
 
 ants:ants_000085 a ants:DataElement ;
@@ -987,6 +1141,8 @@ ants:ants_000085 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Right-Amygdala" ;
     ants:structure_id 54 ;
+    ants:structure_id_freesurfer 54 ;
+    ants:structure_id_neuromorphometrics 31 ;
     ants:unit "mm^3" .
 
 ants:ants_000086 a ants:DataElement ;
@@ -999,6 +1155,8 @@ ants:ants_000086 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Right-Amygdala" ;
     ants:structure_id 54 ;
+    ants:structure_id_freesurfer 54 ;
+    ants:structure_id_neuromorphometrics 31 ;
     ants:unit "mm^2" .
 
 ants:ants_000087 a ants:DataElement ;
@@ -1011,6 +1169,8 @@ ants:ants_000087 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Right-Accumbens-area" ;
     ants:structure_id 58 ;
+    ants:structure_id_freesurfer 58 ;
+    ants:structure_id_neuromorphometrics 23 ;
     ants:unit "voxel" .
 
 ants:ants_000088 a ants:DataElement ;
@@ -1023,6 +1183,8 @@ ants:ants_000088 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Right-Accumbens-area" ;
     ants:structure_id 58 ;
+    ants:structure_id_freesurfer 58 ;
+    ants:structure_id_neuromorphometrics 23 ;
     ants:unit "mm^3" .
 
 ants:ants_000089 a ants:DataElement ;
@@ -1035,6 +1197,8 @@ ants:ants_000089 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Right-Accumbens-area" ;
     ants:structure_id 58 ;
+    ants:structure_id_freesurfer 58 ;
+    ants:structure_id_neuromorphometrics 23 ;
     ants:unit "mm^2" .
 
 ants:ants_000090 a ants:DataElement ;
@@ -1046,6 +1210,8 @@ ants:ants_000090 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Right-VentralDC" ;
     ants:structure_id 60 ;
+    ants:structure_id_freesurfer 60 ;
+    ants:structure_id_neuromorphometrics 61 ;
     ants:unit "voxel" .
 
 ants:ants_000091 a ants:DataElement ;
@@ -1057,6 +1223,8 @@ ants:ants_000091 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Right-VentralDC" ;
     ants:structure_id 60 ;
+    ants:structure_id_freesurfer 60 ;
+    ants:structure_id_neuromorphometrics 61 ;
     ants:unit "mm^3" .
 
 ants:ants_000092 a ants:DataElement ;
@@ -1068,6 +1236,8 @@ ants:ants_000092 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Right-VentralDC" ;
     ants:structure_id 60 ;
+    ants:structure_id_freesurfer 60 ;
+    ants:structure_id_neuromorphometrics 61 ;
     ants:unit "mm^2" .
 
 ants:ants_000093 a ants:DataElement ;
@@ -1080,6 +1250,8 @@ ants:ants_000093 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Right-vessel" ;
     ants:structure_id 62 ;
+    ants:structure_id_freesurfer 62 ;
+    ants:structure_id_neuromorphometrics 63 ;
     ants:unit "voxel" .
 
 ants:ants_000094 a ants:DataElement ;
@@ -1092,6 +1264,8 @@ ants:ants_000094 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Right-vessel" ;
     ants:structure_id 62 ;
+    ants:structure_id_freesurfer 62 ;
+    ants:structure_id_neuromorphometrics 63 ;
     ants:unit "mm^3" .
 
 ants:ants_000095 a ants:DataElement ;
@@ -1104,6 +1278,8 @@ ants:ants_000095 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Right-vessel" ;
     ants:structure_id 62 ;
+    ants:structure_id_freesurfer 62 ;
+    ants:structure_id_neuromorphometrics 63 ;
     ants:unit "mm^2" .
 
 ants:ants_000096 a ants:DataElement ;
@@ -1115,6 +1291,8 @@ ants:ants_000096 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Optic-Chiasm" ;
     ants:structure_id 85 ;
+    ants:structure_id_freesurfer 85 ;
+    ants:structure_id_neuromorphometrics 69 ;
     ants:unit "voxel" .
 
 ants:ants_000097 a ants:DataElement ;
@@ -1126,6 +1304,8 @@ ants:ants_000097 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Optic-Chiasm" ;
     ants:structure_id 85 ;
+    ants:structure_id_freesurfer 85 ;
+    ants:structure_id_neuromorphometrics 69 ;
     ants:unit "mm^3" .
 
 ants:ants_000098 a ants:DataElement ;
@@ -1137,6 +1317,8 @@ ants:ants_000098 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Optic-Chiasm" ;
     ants:structure_id 85 ;
+    ants:structure_id_freesurfer 85 ;
+    ants:structure_id_neuromorphometrics 69 ;
     ants:unit "mm^2" .
 
 ants:ants_000099 a ants:DataElement ;
@@ -1148,6 +1330,8 @@ ants:ants_000099 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Left basal forebrain" ;
     ants:structure_id 91 ;
+    ants:structure_id_freesurfer 91 ;
+    ants:structure_id_neuromorphometrics 75 ;
     ants:unit "voxel" .
 
 ants:ants_000100 a ants:DataElement ;
@@ -1159,6 +1343,8 @@ ants:ants_000100 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Left basal forebrain" ;
     ants:structure_id 91 ;
+    ants:structure_id_freesurfer 91 ;
+    ants:structure_id_neuromorphometrics 75 ;
     ants:unit "mm^3" .
 
 ants:ants_000101 a ants:DataElement ;
@@ -1170,6 +1356,8 @@ ants:ants_000101 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Left basal forebrain" ;
     ants:structure_id 91 ;
+    ants:structure_id_freesurfer 91 ;
+    ants:structure_id_neuromorphometrics 75 ;
     ants:unit "mm^2" .
 
 ants:ants_000102 a ants:DataElement ;
@@ -1181,6 +1369,8 @@ ants:ants_000102 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Right basal forebrain" ;
     ants:structure_id 92 ;
+    ants:structure_id_freesurfer 92 ;
+    ants:structure_id_neuromorphometrics 76 ;
     ants:unit "voxel" .
 
 ants:ants_000103 a ants:DataElement ;
@@ -1192,6 +1382,8 @@ ants:ants_000103 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Right basal forebrain" ;
     ants:structure_id 92 ;
+    ants:structure_id_freesurfer 92 ;
+    ants:structure_id_neuromorphometrics 76 ;
     ants:unit "mm^3" .
 
 ants:ants_000104 a ants:DataElement ;
@@ -1203,6 +1395,8 @@ ants:ants_000104 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Right basal forebrain" ;
     ants:structure_id 92 ;
+    ants:structure_id_freesurfer 92 ;
+    ants:structure_id_neuromorphometrics 76 ;
     ants:unit "mm^2" .
 
 ants:ants_000105 a ants:DataElement ;
@@ -1213,6 +1407,8 @@ ants:ants_000105 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Cerebellar vermal lobules I - V" ;
     ants:structure_id 630 ;
+    ants:structure_id_freesurfer 630 ;
+    ants:structure_id_neuromorphometrics 71 ;
     ants:unit "voxel" .
 
 ants:ants_000106 a ants:DataElement ;
@@ -1223,6 +1419,8 @@ ants:ants_000106 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Cerebellar vermal lobules I - V" ;
     ants:structure_id 630 ;
+    ants:structure_id_freesurfer 630 ;
+    ants:structure_id_neuromorphometrics 71 ;
     ants:unit "mm^3" .
 
 ants:ants_000107 a ants:DataElement ;
@@ -1233,6 +1431,8 @@ ants:ants_000107 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Cerebellar vermal lobules I - V" ;
     ants:structure_id 630 ;
+    ants:structure_id_freesurfer 630 ;
+    ants:structure_id_neuromorphometrics 71 ;
     ants:unit "mm^2" .
 
 ants:ants_000108 a ants:DataElement ;
@@ -1243,6 +1443,8 @@ ants:ants_000108 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Cerebellar vermal lobules VI - VII" ;
     ants:structure_id 631 ;
+    ants:structure_id_freesurfer 631 ;
+    ants:structure_id_neuromorphometrics 72 ;
     ants:unit "voxel" .
 
 ants:ants_000109 a ants:DataElement ;
@@ -1253,6 +1455,8 @@ ants:ants_000109 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Cerebellar vermal lobules VI - VII" ;
     ants:structure_id 631 ;
+    ants:structure_id_freesurfer 631 ;
+    ants:structure_id_neuromorphometrics 72 ;
     ants:unit "mm^3" .
 
 ants:ants_000110 a ants:DataElement ;
@@ -1263,6 +1467,8 @@ ants:ants_000110 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Cerebellar vermal lobules VI - VII" ;
     ants:structure_id 631 ;
+    ants:structure_id_freesurfer 631 ;
+    ants:structure_id_neuromorphometrics 72 ;
     ants:unit "mm^2" .
 
 ants:ants_000111 a ants:DataElement ;
@@ -1273,6 +1479,8 @@ ants:ants_000111 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "Cerebellar vermal lobules VIII - X" ;
     ants:structure_id 632 ;
+    ants:structure_id_freesurfer 632 ;
+    ants:structure_id_neuromorphometrics 73 ;
     ants:unit "voxel" .
 
 ants:ants_000112 a ants:DataElement ;
@@ -1283,6 +1491,8 @@ ants:ants_000112 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "Cerebellar vermal lobules VIII - X" ;
     ants:structure_id 632 ;
+    ants:structure_id_freesurfer 632 ;
+    ants:structure_id_neuromorphometrics 73 ;
     ants:unit "mm^3" .
 
 ants:ants_000113 a ants:DataElement ;
@@ -1293,6 +1503,8 @@ ants:ants_000113 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "Cerebellar vermal lobules VIII - X" ;
     ants:structure_id 632 ;
+    ants:structure_id_freesurfer 632 ;
+    ants:structure_id_neuromorphometrics 73 ;
     ants:unit "mm^2" .
 
 ants:ants_000114 a ants:DataElement ;
@@ -1304,6 +1516,8 @@ ants:ants_000114 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-caudalanteriorcingulate" ;
     ants:structure_id 1002 ;
+    ants:structure_id_freesurfer 1002 ;
+    ants:structure_id_neuromorphometrics 1002 ;
     ants:unit "voxel" .
 
 ants:ants_000115 a ants:DataElement ;
@@ -1315,6 +1529,8 @@ ants:ants_000115 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-caudalanteriorcingulate" ;
     ants:structure_id 1002 ;
+    ants:structure_id_freesurfer 1002 ;
+    ants:structure_id_neuromorphometrics 1002 ;
     ants:unit "mm^3" .
 
 ants:ants_000116 a ants:DataElement ;
@@ -1326,6 +1542,8 @@ ants:ants_000116 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-caudalanteriorcingulate" ;
     ants:structure_id 1002 ;
+    ants:structure_id_freesurfer 1002 ;
+    ants:structure_id_neuromorphometrics 1002 ;
     ants:unit "mm^2" .
 
 ants:ants_000117 a ants:DataElement ;
@@ -1337,6 +1555,8 @@ ants:ants_000117 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-caudalmiddlefrontal" ;
     ants:structure_id 1003 ;
+    ants:structure_id_freesurfer 1003 ;
+    ants:structure_id_neuromorphometrics 1003 ;
     ants:unit "voxel" .
 
 ants:ants_000118 a ants:DataElement ;
@@ -1348,6 +1568,8 @@ ants:ants_000118 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-caudalmiddlefrontal" ;
     ants:structure_id 1003 ;
+    ants:structure_id_freesurfer 1003 ;
+    ants:structure_id_neuromorphometrics 1003 ;
     ants:unit "mm^3" .
 
 ants:ants_000119 a ants:DataElement ;
@@ -1359,6 +1581,8 @@ ants:ants_000119 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-caudalmiddlefrontal" ;
     ants:structure_id 1003 ;
+    ants:structure_id_freesurfer 1003 ;
+    ants:structure_id_neuromorphometrics 1003 ;
     ants:unit "mm^2" .
 
 ants:ants_000120 a ants:DataElement ;
@@ -1370,6 +1594,8 @@ ants:ants_000120 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-cuneus" ;
     ants:structure_id 1005 ;
+    ants:structure_id_freesurfer 1005 ;
+    ants:structure_id_neuromorphometrics 1005 ;
     ants:unit "voxel" .
 
 ants:ants_000121 a ants:DataElement ;
@@ -1381,6 +1607,8 @@ ants:ants_000121 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-cuneus" ;
     ants:structure_id 1005 ;
+    ants:structure_id_freesurfer 1005 ;
+    ants:structure_id_neuromorphometrics 1005 ;
     ants:unit "mm^3" .
 
 ants:ants_000122 a ants:DataElement ;
@@ -1392,6 +1620,8 @@ ants:ants_000122 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-cuneus" ;
     ants:structure_id 1005 ;
+    ants:structure_id_freesurfer 1005 ;
+    ants:structure_id_neuromorphometrics 1005 ;
     ants:unit "mm^2" .
 
 ants:ants_000123 a ants:DataElement ;
@@ -1403,6 +1633,8 @@ ants:ants_000123 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-entorhinal" ;
     ants:structure_id 1006 ;
+    ants:structure_id_freesurfer 1006 ;
+    ants:structure_id_neuromorphometrics 1006 ;
     ants:unit "voxel" .
 
 ants:ants_000124 a ants:DataElement ;
@@ -1414,6 +1646,8 @@ ants:ants_000124 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-entorhinal" ;
     ants:structure_id 1006 ;
+    ants:structure_id_freesurfer 1006 ;
+    ants:structure_id_neuromorphometrics 1006 ;
     ants:unit "mm^3" .
 
 ants:ants_000125 a ants:DataElement ;
@@ -1425,6 +1659,8 @@ ants:ants_000125 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-entorhinal" ;
     ants:structure_id 1006 ;
+    ants:structure_id_freesurfer 1006 ;
+    ants:structure_id_neuromorphometrics 1006 ;
     ants:unit "mm^2" .
 
 ants:ants_000126 a ants:DataElement ;
@@ -1436,6 +1672,8 @@ ants:ants_000126 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-fusiform" ;
     ants:structure_id 1007 ;
+    ants:structure_id_freesurfer 1007 ;
+    ants:structure_id_neuromorphometrics 1007 ;
     ants:unit "voxel" .
 
 ants:ants_000127 a ants:DataElement ;
@@ -1447,6 +1685,8 @@ ants:ants_000127 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-fusiform" ;
     ants:structure_id 1007 ;
+    ants:structure_id_freesurfer 1007 ;
+    ants:structure_id_neuromorphometrics 1007 ;
     ants:unit "mm^3" .
 
 ants:ants_000128 a ants:DataElement ;
@@ -1458,6 +1698,8 @@ ants:ants_000128 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-fusiform" ;
     ants:structure_id 1007 ;
+    ants:structure_id_freesurfer 1007 ;
+    ants:structure_id_neuromorphometrics 1007 ;
     ants:unit "mm^2" .
 
 ants:ants_000129 a ants:DataElement ;
@@ -1469,6 +1711,8 @@ ants:ants_000129 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-inferiorparietal" ;
     ants:structure_id 1008 ;
+    ants:structure_id_freesurfer 1008 ;
+    ants:structure_id_neuromorphometrics 1008 ;
     ants:unit "voxel" .
 
 ants:ants_000130 a ants:DataElement ;
@@ -1480,6 +1724,8 @@ ants:ants_000130 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-inferiorparietal" ;
     ants:structure_id 1008 ;
+    ants:structure_id_freesurfer 1008 ;
+    ants:structure_id_neuromorphometrics 1008 ;
     ants:unit "mm^3" .
 
 ants:ants_000131 a ants:DataElement ;
@@ -1491,6 +1737,8 @@ ants:ants_000131 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-inferiorparietal" ;
     ants:structure_id 1008 ;
+    ants:structure_id_freesurfer 1008 ;
+    ants:structure_id_neuromorphometrics 1008 ;
     ants:unit "mm^2" .
 
 ants:ants_000132 a ants:DataElement ;
@@ -1502,6 +1750,8 @@ ants:ants_000132 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-inferiortemporal" ;
     ants:structure_id 1009 ;
+    ants:structure_id_freesurfer 1009 ;
+    ants:structure_id_neuromorphometrics 1009 ;
     ants:unit "voxel" .
 
 ants:ants_000133 a ants:DataElement ;
@@ -1513,6 +1763,8 @@ ants:ants_000133 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-inferiortemporal" ;
     ants:structure_id 1009 ;
+    ants:structure_id_freesurfer 1009 ;
+    ants:structure_id_neuromorphometrics 1009 ;
     ants:unit "mm^3" .
 
 ants:ants_000134 a ants:DataElement ;
@@ -1524,6 +1776,8 @@ ants:ants_000134 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-inferiortemporal" ;
     ants:structure_id 1009 ;
+    ants:structure_id_freesurfer 1009 ;
+    ants:structure_id_neuromorphometrics 1009 ;
     ants:unit "mm^2" .
 
 ants:ants_000135 a ants:DataElement ;
@@ -1535,6 +1789,8 @@ ants:ants_000135 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-isthmuscingulate" ;
     ants:structure_id 1010 ;
+    ants:structure_id_freesurfer 1010 ;
+    ants:structure_id_neuromorphometrics 1010 ;
     ants:unit "voxel" .
 
 ants:ants_000136 a ants:DataElement ;
@@ -1546,6 +1802,8 @@ ants:ants_000136 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-isthmuscingulate" ;
     ants:structure_id 1010 ;
+    ants:structure_id_freesurfer 1010 ;
+    ants:structure_id_neuromorphometrics 1010 ;
     ants:unit "mm^3" .
 
 ants:ants_000137 a ants:DataElement ;
@@ -1557,6 +1815,8 @@ ants:ants_000137 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-isthmuscingulate" ;
     ants:structure_id 1010 ;
+    ants:structure_id_freesurfer 1010 ;
+    ants:structure_id_neuromorphometrics 1010 ;
     ants:unit "mm^2" .
 
 ants:ants_000138 a ants:DataElement ;
@@ -1568,6 +1828,8 @@ ants:ants_000138 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-lateraloccipital" ;
     ants:structure_id 1011 ;
+    ants:structure_id_freesurfer 1011 ;
+    ants:structure_id_neuromorphometrics 1011 ;
     ants:unit "voxel" .
 
 ants:ants_000139 a ants:DataElement ;
@@ -1579,6 +1841,8 @@ ants:ants_000139 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-lateraloccipital" ;
     ants:structure_id 1011 ;
+    ants:structure_id_freesurfer 1011 ;
+    ants:structure_id_neuromorphometrics 1011 ;
     ants:unit "mm^3" .
 
 ants:ants_000140 a ants:DataElement ;
@@ -1590,6 +1854,8 @@ ants:ants_000140 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-lateraloccipital" ;
     ants:structure_id 1011 ;
+    ants:structure_id_freesurfer 1011 ;
+    ants:structure_id_neuromorphometrics 1011 ;
     ants:unit "mm^2" .
 
 ants:ants_000141 a ants:DataElement ;
@@ -1601,6 +1867,8 @@ ants:ants_000141 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-lateralorbitofrontal" ;
     ants:structure_id 1012 ;
+    ants:structure_id_freesurfer 1012 ;
+    ants:structure_id_neuromorphometrics 1012 ;
     ants:unit "voxel" .
 
 ants:ants_000142 a ants:DataElement ;
@@ -1612,6 +1880,8 @@ ants:ants_000142 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-lateralorbitofrontal" ;
     ants:structure_id 1012 ;
+    ants:structure_id_freesurfer 1012 ;
+    ants:structure_id_neuromorphometrics 1012 ;
     ants:unit "mm^3" .
 
 ants:ants_000143 a ants:DataElement ;
@@ -1623,6 +1893,8 @@ ants:ants_000143 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-lateralorbitofrontal" ;
     ants:structure_id 1012 ;
+    ants:structure_id_freesurfer 1012 ;
+    ants:structure_id_neuromorphometrics 1012 ;
     ants:unit "mm^2" .
 
 ants:ants_000144 a ants:DataElement ;
@@ -1634,6 +1906,8 @@ ants:ants_000144 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-lingual" ;
     ants:structure_id 1013 ;
+    ants:structure_id_freesurfer 1013 ;
+    ants:structure_id_neuromorphometrics 1013 ;
     ants:unit "voxel" .
 
 ants:ants_000145 a ants:DataElement ;
@@ -1645,6 +1919,8 @@ ants:ants_000145 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-lingual" ;
     ants:structure_id 1013 ;
+    ants:structure_id_freesurfer 1013 ;
+    ants:structure_id_neuromorphometrics 1013 ;
     ants:unit "mm^3" .
 
 ants:ants_000146 a ants:DataElement ;
@@ -1656,6 +1932,8 @@ ants:ants_000146 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-lingual" ;
     ants:structure_id 1013 ;
+    ants:structure_id_freesurfer 1013 ;
+    ants:structure_id_neuromorphometrics 1013 ;
     ants:unit "mm^2" .
 
 ants:ants_000147 a ants:DataElement ;
@@ -1667,6 +1945,8 @@ ants:ants_000147 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-medialorbitofrontal" ;
     ants:structure_id 1014 ;
+    ants:structure_id_freesurfer 1014 ;
+    ants:structure_id_neuromorphometrics 1014 ;
     ants:unit "voxel" .
 
 ants:ants_000148 a ants:DataElement ;
@@ -1678,6 +1958,8 @@ ants:ants_000148 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-medialorbitofrontal" ;
     ants:structure_id 1014 ;
+    ants:structure_id_freesurfer 1014 ;
+    ants:structure_id_neuromorphometrics 1014 ;
     ants:unit "mm^3" .
 
 ants:ants_000149 a ants:DataElement ;
@@ -1689,6 +1971,8 @@ ants:ants_000149 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-medialorbitofrontal" ;
     ants:structure_id 1014 ;
+    ants:structure_id_freesurfer 1014 ;
+    ants:structure_id_neuromorphometrics 1014 ;
     ants:unit "mm^2" .
 
 ants:ants_000150 a ants:DataElement ;
@@ -1700,6 +1984,8 @@ ants:ants_000150 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-middletemporal" ;
     ants:structure_id 1015 ;
+    ants:structure_id_freesurfer 1015 ;
+    ants:structure_id_neuromorphometrics 1015 ;
     ants:unit "voxel" .
 
 ants:ants_000151 a ants:DataElement ;
@@ -1711,6 +1997,8 @@ ants:ants_000151 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-middletemporal" ;
     ants:structure_id 1015 ;
+    ants:structure_id_freesurfer 1015 ;
+    ants:structure_id_neuromorphometrics 1015 ;
     ants:unit "mm^3" .
 
 ants:ants_000152 a ants:DataElement ;
@@ -1722,6 +2010,8 @@ ants:ants_000152 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-middletemporal" ;
     ants:structure_id 1015 ;
+    ants:structure_id_freesurfer 1015 ;
+    ants:structure_id_neuromorphometrics 1015 ;
     ants:unit "mm^2" .
 
 ants:ants_000153 a ants:DataElement ;
@@ -1733,6 +2023,8 @@ ants:ants_000153 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-parahippocampal" ;
     ants:structure_id 1016 ;
+    ants:structure_id_freesurfer 1016 ;
+    ants:structure_id_neuromorphometrics 1016 ;
     ants:unit "voxel" .
 
 ants:ants_000154 a ants:DataElement ;
@@ -1744,6 +2036,8 @@ ants:ants_000154 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-parahippocampal" ;
     ants:structure_id 1016 ;
+    ants:structure_id_freesurfer 1016 ;
+    ants:structure_id_neuromorphometrics 1016 ;
     ants:unit "mm^3" .
 
 ants:ants_000155 a ants:DataElement ;
@@ -1755,6 +2049,8 @@ ants:ants_000155 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-parahippocampal" ;
     ants:structure_id 1016 ;
+    ants:structure_id_freesurfer 1016 ;
+    ants:structure_id_neuromorphometrics 1016 ;
     ants:unit "mm^2" .
 
 ants:ants_000156 a ants:DataElement ;
@@ -1766,6 +2062,8 @@ ants:ants_000156 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-paracentral" ;
     ants:structure_id 1017 ;
+    ants:structure_id_freesurfer 1017 ;
+    ants:structure_id_neuromorphometrics 1017 ;
     ants:unit "voxel" .
 
 ants:ants_000157 a ants:DataElement ;
@@ -1777,6 +2075,8 @@ ants:ants_000157 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-paracentral" ;
     ants:structure_id 1017 ;
+    ants:structure_id_freesurfer 1017 ;
+    ants:structure_id_neuromorphometrics 1017 ;
     ants:unit "mm^3" .
 
 ants:ants_000158 a ants:DataElement ;
@@ -1788,6 +2088,8 @@ ants:ants_000158 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-paracentral" ;
     ants:structure_id 1017 ;
+    ants:structure_id_freesurfer 1017 ;
+    ants:structure_id_neuromorphometrics 1017 ;
     ants:unit "mm^2" .
 
 ants:ants_000159 a ants:DataElement ;
@@ -1799,6 +2101,8 @@ ants:ants_000159 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-parsopercularis" ;
     ants:structure_id 1018 ;
+    ants:structure_id_freesurfer 1018 ;
+    ants:structure_id_neuromorphometrics 1018 ;
     ants:unit "voxel" .
 
 ants:ants_000160 a ants:DataElement ;
@@ -1810,6 +2114,8 @@ ants:ants_000160 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-parsopercularis" ;
     ants:structure_id 1018 ;
+    ants:structure_id_freesurfer 1018 ;
+    ants:structure_id_neuromorphometrics 1018 ;
     ants:unit "mm^3" .
 
 ants:ants_000161 a ants:DataElement ;
@@ -1821,6 +2127,8 @@ ants:ants_000161 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-parsopercularis" ;
     ants:structure_id 1018 ;
+    ants:structure_id_freesurfer 1018 ;
+    ants:structure_id_neuromorphometrics 1018 ;
     ants:unit "mm^2" .
 
 ants:ants_000162 a ants:DataElement ;
@@ -1832,6 +2140,8 @@ ants:ants_000162 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-parsorbitalis" ;
     ants:structure_id 1019 ;
+    ants:structure_id_freesurfer 1019 ;
+    ants:structure_id_neuromorphometrics 1019 ;
     ants:unit "voxel" .
 
 ants:ants_000163 a ants:DataElement ;
@@ -1843,6 +2153,8 @@ ants:ants_000163 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-parsorbitalis" ;
     ants:structure_id 1019 ;
+    ants:structure_id_freesurfer 1019 ;
+    ants:structure_id_neuromorphometrics 1019 ;
     ants:unit "mm^3" .
 
 ants:ants_000164 a ants:DataElement ;
@@ -1854,6 +2166,8 @@ ants:ants_000164 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-parsorbitalis" ;
     ants:structure_id 1019 ;
+    ants:structure_id_freesurfer 1019 ;
+    ants:structure_id_neuromorphometrics 1019 ;
     ants:unit "mm^2" .
 
 ants:ants_000165 a ants:DataElement ;
@@ -1865,6 +2179,8 @@ ants:ants_000165 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-parstriangularis" ;
     ants:structure_id 1020 ;
+    ants:structure_id_freesurfer 1020 ;
+    ants:structure_id_neuromorphometrics 1020 ;
     ants:unit "voxel" .
 
 ants:ants_000166 a ants:DataElement ;
@@ -1876,6 +2192,8 @@ ants:ants_000166 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-parstriangularis" ;
     ants:structure_id 1020 ;
+    ants:structure_id_freesurfer 1020 ;
+    ants:structure_id_neuromorphometrics 1020 ;
     ants:unit "mm^3" .
 
 ants:ants_000167 a ants:DataElement ;
@@ -1887,6 +2205,8 @@ ants:ants_000167 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-parstriangularis" ;
     ants:structure_id 1020 ;
+    ants:structure_id_freesurfer 1020 ;
+    ants:structure_id_neuromorphometrics 1020 ;
     ants:unit "mm^2" .
 
 ants:ants_000168 a ants:DataElement ;
@@ -1898,6 +2218,8 @@ ants:ants_000168 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-pericalcarine" ;
     ants:structure_id 1021 ;
+    ants:structure_id_freesurfer 1021 ;
+    ants:structure_id_neuromorphometrics 1021 ;
     ants:unit "voxel" .
 
 ants:ants_000169 a ants:DataElement ;
@@ -1909,6 +2231,8 @@ ants:ants_000169 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-pericalcarine" ;
     ants:structure_id 1021 ;
+    ants:structure_id_freesurfer 1021 ;
+    ants:structure_id_neuromorphometrics 1021 ;
     ants:unit "mm^3" .
 
 ants:ants_000170 a ants:DataElement ;
@@ -1920,6 +2244,8 @@ ants:ants_000170 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-pericalcarine" ;
     ants:structure_id 1021 ;
+    ants:structure_id_freesurfer 1021 ;
+    ants:structure_id_neuromorphometrics 1021 ;
     ants:unit "mm^2" .
 
 ants:ants_000171 a ants:DataElement ;
@@ -1931,6 +2257,8 @@ ants:ants_000171 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-postcentral" ;
     ants:structure_id 1022 ;
+    ants:structure_id_freesurfer 1022 ;
+    ants:structure_id_neuromorphometrics 1022 ;
     ants:unit "voxel" .
 
 ants:ants_000172 a ants:DataElement ;
@@ -1942,6 +2270,8 @@ ants:ants_000172 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-postcentral" ;
     ants:structure_id 1022 ;
+    ants:structure_id_freesurfer 1022 ;
+    ants:structure_id_neuromorphometrics 1022 ;
     ants:unit "mm^3" .
 
 ants:ants_000173 a ants:DataElement ;
@@ -1953,6 +2283,8 @@ ants:ants_000173 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-postcentral" ;
     ants:structure_id 1022 ;
+    ants:structure_id_freesurfer 1022 ;
+    ants:structure_id_neuromorphometrics 1022 ;
     ants:unit "mm^2" .
 
 ants:ants_000174 a ants:DataElement ;
@@ -1964,6 +2296,8 @@ ants:ants_000174 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-posteriorcingulate" ;
     ants:structure_id 1023 ;
+    ants:structure_id_freesurfer 1023 ;
+    ants:structure_id_neuromorphometrics 1023 ;
     ants:unit "voxel" .
 
 ants:ants_000175 a ants:DataElement ;
@@ -1975,6 +2309,8 @@ ants:ants_000175 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-posteriorcingulate" ;
     ants:structure_id 1023 ;
+    ants:structure_id_freesurfer 1023 ;
+    ants:structure_id_neuromorphometrics 1023 ;
     ants:unit "mm^3" .
 
 ants:ants_000176 a ants:DataElement ;
@@ -1986,6 +2322,8 @@ ants:ants_000176 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-posteriorcingulate" ;
     ants:structure_id 1023 ;
+    ants:structure_id_freesurfer 1023 ;
+    ants:structure_id_neuromorphometrics 1023 ;
     ants:unit "mm^2" .
 
 ants:ants_000177 a ants:DataElement ;
@@ -1997,6 +2335,8 @@ ants:ants_000177 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-precentral" ;
     ants:structure_id 1024 ;
+    ants:structure_id_freesurfer 1024 ;
+    ants:structure_id_neuromorphometrics 1024 ;
     ants:unit "voxel" .
 
 ants:ants_000178 a ants:DataElement ;
@@ -2008,6 +2348,8 @@ ants:ants_000178 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-precentral" ;
     ants:structure_id 1024 ;
+    ants:structure_id_freesurfer 1024 ;
+    ants:structure_id_neuromorphometrics 1024 ;
     ants:unit "mm^3" .
 
 ants:ants_000179 a ants:DataElement ;
@@ -2019,6 +2361,8 @@ ants:ants_000179 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-precentral" ;
     ants:structure_id 1024 ;
+    ants:structure_id_freesurfer 1024 ;
+    ants:structure_id_neuromorphometrics 1024 ;
     ants:unit "mm^2" .
 
 ants:ants_000180 a ants:DataElement ;
@@ -2030,6 +2374,8 @@ ants:ants_000180 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-precuneus" ;
     ants:structure_id 1025 ;
+    ants:structure_id_freesurfer 1025 ;
+    ants:structure_id_neuromorphometrics 1025 ;
     ants:unit "voxel" .
 
 ants:ants_000181 a ants:DataElement ;
@@ -2041,6 +2387,8 @@ ants:ants_000181 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-precuneus" ;
     ants:structure_id 1025 ;
+    ants:structure_id_freesurfer 1025 ;
+    ants:structure_id_neuromorphometrics 1025 ;
     ants:unit "mm^3" .
 
 ants:ants_000182 a ants:DataElement ;
@@ -2052,6 +2400,8 @@ ants:ants_000182 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-precuneus" ;
     ants:structure_id 1025 ;
+    ants:structure_id_freesurfer 1025 ;
+    ants:structure_id_neuromorphometrics 1025 ;
     ants:unit "mm^2" .
 
 ants:ants_000183 a ants:DataElement ;
@@ -2063,6 +2413,8 @@ ants:ants_000183 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-rostralanteriorcingulate" ;
     ants:structure_id 1026 ;
+    ants:structure_id_freesurfer 1026 ;
+    ants:structure_id_neuromorphometrics 1026 ;
     ants:unit "voxel" .
 
 ants:ants_000184 a ants:DataElement ;
@@ -2074,6 +2426,8 @@ ants:ants_000184 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-rostralanteriorcingulate" ;
     ants:structure_id 1026 ;
+    ants:structure_id_freesurfer 1026 ;
+    ants:structure_id_neuromorphometrics 1026 ;
     ants:unit "mm^3" .
 
 ants:ants_000185 a ants:DataElement ;
@@ -2085,6 +2439,8 @@ ants:ants_000185 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-rostralanteriorcingulate" ;
     ants:structure_id 1026 ;
+    ants:structure_id_freesurfer 1026 ;
+    ants:structure_id_neuromorphometrics 1026 ;
     ants:unit "mm^2" .
 
 ants:ants_000186 a ants:DataElement ;
@@ -2096,6 +2452,8 @@ ants:ants_000186 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-rostralmiddlefrontal" ;
     ants:structure_id 1027 ;
+    ants:structure_id_freesurfer 1027 ;
+    ants:structure_id_neuromorphometrics 1027 ;
     ants:unit "voxel" .
 
 ants:ants_000187 a ants:DataElement ;
@@ -2107,6 +2465,8 @@ ants:ants_000187 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-rostralmiddlefrontal" ;
     ants:structure_id 1027 ;
+    ants:structure_id_freesurfer 1027 ;
+    ants:structure_id_neuromorphometrics 1027 ;
     ants:unit "mm^3" .
 
 ants:ants_000188 a ants:DataElement ;
@@ -2118,6 +2478,8 @@ ants:ants_000188 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-rostralmiddlefrontal" ;
     ants:structure_id 1027 ;
+    ants:structure_id_freesurfer 1027 ;
+    ants:structure_id_neuromorphometrics 1027 ;
     ants:unit "mm^2" .
 
 ants:ants_000189 a ants:DataElement ;
@@ -2129,6 +2491,8 @@ ants:ants_000189 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-superiorfrontal" ;
     ants:structure_id 1028 ;
+    ants:structure_id_freesurfer 1028 ;
+    ants:structure_id_neuromorphometrics 1028 ;
     ants:unit "voxel" .
 
 ants:ants_000190 a ants:DataElement ;
@@ -2140,6 +2504,8 @@ ants:ants_000190 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-superiorfrontal" ;
     ants:structure_id 1028 ;
+    ants:structure_id_freesurfer 1028 ;
+    ants:structure_id_neuromorphometrics 1028 ;
     ants:unit "mm^3" .
 
 ants:ants_000191 a ants:DataElement ;
@@ -2151,6 +2517,8 @@ ants:ants_000191 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-superiorfrontal" ;
     ants:structure_id 1028 ;
+    ants:structure_id_freesurfer 1028 ;
+    ants:structure_id_neuromorphometrics 1028 ;
     ants:unit "mm^2" .
 
 ants:ants_000192 a ants:DataElement ;
@@ -2162,6 +2530,8 @@ ants:ants_000192 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-superiorparietal" ;
     ants:structure_id 1029 ;
+    ants:structure_id_freesurfer 1029 ;
+    ants:structure_id_neuromorphometrics 1029 ;
     ants:unit "voxel" .
 
 ants:ants_000193 a ants:DataElement ;
@@ -2173,6 +2543,8 @@ ants:ants_000193 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-superiorparietal" ;
     ants:structure_id 1029 ;
+    ants:structure_id_freesurfer 1029 ;
+    ants:structure_id_neuromorphometrics 1029 ;
     ants:unit "mm^3" .
 
 ants:ants_000194 a ants:DataElement ;
@@ -2184,6 +2556,8 @@ ants:ants_000194 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-superiorparietal" ;
     ants:structure_id 1029 ;
+    ants:structure_id_freesurfer 1029 ;
+    ants:structure_id_neuromorphometrics 1029 ;
     ants:unit "mm^2" .
 
 ants:ants_000195 a ants:DataElement ;
@@ -2195,6 +2569,8 @@ ants:ants_000195 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-superiortemporal" ;
     ants:structure_id 1030 ;
+    ants:structure_id_freesurfer 1030 ;
+    ants:structure_id_neuromorphometrics 1030 ;
     ants:unit "voxel" .
 
 ants:ants_000196 a ants:DataElement ;
@@ -2206,6 +2582,8 @@ ants:ants_000196 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-superiortemporal" ;
     ants:structure_id 1030 ;
+    ants:structure_id_freesurfer 1030 ;
+    ants:structure_id_neuromorphometrics 1030 ;
     ants:unit "mm^3" .
 
 ants:ants_000197 a ants:DataElement ;
@@ -2217,6 +2595,8 @@ ants:ants_000197 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-superiortemporal" ;
     ants:structure_id 1030 ;
+    ants:structure_id_freesurfer 1030 ;
+    ants:structure_id_neuromorphometrics 1030 ;
     ants:unit "mm^2" .
 
 ants:ants_000198 a ants:DataElement ;
@@ -2228,6 +2608,8 @@ ants:ants_000198 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-supramarginal" ;
     ants:structure_id 1031 ;
+    ants:structure_id_freesurfer 1031 ;
+    ants:structure_id_neuromorphometrics 1031 ;
     ants:unit "voxel" .
 
 ants:ants_000199 a ants:DataElement ;
@@ -2239,6 +2621,8 @@ ants:ants_000199 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-supramarginal" ;
     ants:structure_id 1031 ;
+    ants:structure_id_freesurfer 1031 ;
+    ants:structure_id_neuromorphometrics 1031 ;
     ants:unit "mm^3" .
 
 ants:ants_000200 a ants:DataElement ;
@@ -2250,6 +2634,8 @@ ants:ants_000200 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-supramarginal" ;
     ants:structure_id 1031 ;
+    ants:structure_id_freesurfer 1031 ;
+    ants:structure_id_neuromorphometrics 1031 ;
     ants:unit "mm^2" .
 
 ants:ants_000201 a ants:DataElement ;
@@ -2261,6 +2647,8 @@ ants:ants_000201 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-transversetemporal" ;
     ants:structure_id 1034 ;
+    ants:structure_id_freesurfer 1034 ;
+    ants:structure_id_neuromorphometrics 1034 ;
     ants:unit "voxel" .
 
 ants:ants_000202 a ants:DataElement ;
@@ -2272,6 +2660,8 @@ ants:ants_000202 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-transversetemporal" ;
     ants:structure_id 1034 ;
+    ants:structure_id_freesurfer 1034 ;
+    ants:structure_id_neuromorphometrics 1034 ;
     ants:unit "mm^3" .
 
 ants:ants_000203 a ants:DataElement ;
@@ -2283,6 +2673,8 @@ ants:ants_000203 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-transversetemporal" ;
     ants:structure_id 1034 ;
+    ants:structure_id_freesurfer 1034 ;
+    ants:structure_id_neuromorphometrics 1034 ;
     ants:unit "mm^2" .
 
 ants:ants_000204 a ants:DataElement ;
@@ -2294,6 +2686,8 @@ ants:ants_000204 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-lh-insula" ;
     ants:structure_id 1035 ;
+    ants:structure_id_freesurfer 1035 ;
+    ants:structure_id_neuromorphometrics 1035 ;
     ants:unit "voxel" .
 
 ants:ants_000205 a ants:DataElement ;
@@ -2305,6 +2699,8 @@ ants:ants_000205 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-lh-insula" ;
     ants:structure_id 1035 ;
+    ants:structure_id_freesurfer 1035 ;
+    ants:structure_id_neuromorphometrics 1035 ;
     ants:unit "mm^3" .
 
 ants:ants_000206 a ants:DataElement ;
@@ -2316,6 +2712,8 @@ ants:ants_000206 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-lh-insula" ;
     ants:structure_id 1035 ;
+    ants:structure_id_freesurfer 1035 ;
+    ants:structure_id_neuromorphometrics 1035 ;
     ants:unit "mm^2" .
 
 ants:ants_000207 a ants:DataElement ;
@@ -2327,6 +2725,8 @@ ants:ants_000207 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-caudalanteriorcingulate" ;
     ants:structure_id 2002 ;
+    ants:structure_id_freesurfer 2002 ;
+    ants:structure_id_neuromorphometrics 2002 ;
     ants:unit "voxel" .
 
 ants:ants_000208 a ants:DataElement ;
@@ -2338,6 +2738,8 @@ ants:ants_000208 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-caudalanteriorcingulate" ;
     ants:structure_id 2002 ;
+    ants:structure_id_freesurfer 2002 ;
+    ants:structure_id_neuromorphometrics 2002 ;
     ants:unit "mm^3" .
 
 ants:ants_000209 a ants:DataElement ;
@@ -2349,6 +2751,8 @@ ants:ants_000209 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-caudalanteriorcingulate" ;
     ants:structure_id 2002 ;
+    ants:structure_id_freesurfer 2002 ;
+    ants:structure_id_neuromorphometrics 2002 ;
     ants:unit "mm^2" .
 
 ants:ants_000210 a ants:DataElement ;
@@ -2360,6 +2764,8 @@ ants:ants_000210 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-caudalmiddlefrontal" ;
     ants:structure_id 2003 ;
+    ants:structure_id_freesurfer 2003 ;
+    ants:structure_id_neuromorphometrics 2003 ;
     ants:unit "voxel" .
 
 ants:ants_000211 a ants:DataElement ;
@@ -2371,6 +2777,8 @@ ants:ants_000211 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-caudalmiddlefrontal" ;
     ants:structure_id 2003 ;
+    ants:structure_id_freesurfer 2003 ;
+    ants:structure_id_neuromorphometrics 2003 ;
     ants:unit "mm^3" .
 
 ants:ants_000212 a ants:DataElement ;
@@ -2382,6 +2790,8 @@ ants:ants_000212 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-caudalmiddlefrontal" ;
     ants:structure_id 2003 ;
+    ants:structure_id_freesurfer 2003 ;
+    ants:structure_id_neuromorphometrics 2003 ;
     ants:unit "mm^2" .
 
 ants:ants_000213 a ants:DataElement ;
@@ -2393,6 +2803,8 @@ ants:ants_000213 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-cuneus" ;
     ants:structure_id 2005 ;
+    ants:structure_id_freesurfer 2005 ;
+    ants:structure_id_neuromorphometrics 2005 ;
     ants:unit "voxel" .
 
 ants:ants_000214 a ants:DataElement ;
@@ -2404,6 +2816,8 @@ ants:ants_000214 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-cuneus" ;
     ants:structure_id 2005 ;
+    ants:structure_id_freesurfer 2005 ;
+    ants:structure_id_neuromorphometrics 2005 ;
     ants:unit "mm^3" .
 
 ants:ants_000215 a ants:DataElement ;
@@ -2415,6 +2829,8 @@ ants:ants_000215 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-cuneus" ;
     ants:structure_id 2005 ;
+    ants:structure_id_freesurfer 2005 ;
+    ants:structure_id_neuromorphometrics 2005 ;
     ants:unit "mm^2" .
 
 ants:ants_000216 a ants:DataElement ;
@@ -2426,6 +2842,8 @@ ants:ants_000216 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-entorhinal" ;
     ants:structure_id 2006 ;
+    ants:structure_id_freesurfer 2006 ;
+    ants:structure_id_neuromorphometrics 2006 ;
     ants:unit "voxel" .
 
 ants:ants_000217 a ants:DataElement ;
@@ -2437,6 +2855,8 @@ ants:ants_000217 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-entorhinal" ;
     ants:structure_id 2006 ;
+    ants:structure_id_freesurfer 2006 ;
+    ants:structure_id_neuromorphometrics 2006 ;
     ants:unit "mm^3" .
 
 ants:ants_000218 a ants:DataElement ;
@@ -2448,6 +2868,8 @@ ants:ants_000218 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-entorhinal" ;
     ants:structure_id 2006 ;
+    ants:structure_id_freesurfer 2006 ;
+    ants:structure_id_neuromorphometrics 2006 ;
     ants:unit "mm^2" .
 
 ants:ants_000219 a ants:DataElement ;
@@ -2459,6 +2881,8 @@ ants:ants_000219 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-fusiform" ;
     ants:structure_id 2007 ;
+    ants:structure_id_freesurfer 2007 ;
+    ants:structure_id_neuromorphometrics 2007 ;
     ants:unit "voxel" .
 
 ants:ants_000220 a ants:DataElement ;
@@ -2470,6 +2894,8 @@ ants:ants_000220 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-fusiform" ;
     ants:structure_id 2007 ;
+    ants:structure_id_freesurfer 2007 ;
+    ants:structure_id_neuromorphometrics 2007 ;
     ants:unit "mm^3" .
 
 ants:ants_000221 a ants:DataElement ;
@@ -2481,6 +2907,8 @@ ants:ants_000221 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-fusiform" ;
     ants:structure_id 2007 ;
+    ants:structure_id_freesurfer 2007 ;
+    ants:structure_id_neuromorphometrics 2007 ;
     ants:unit "mm^2" .
 
 ants:ants_000222 a ants:DataElement ;
@@ -2492,6 +2920,8 @@ ants:ants_000222 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-inferiorparietal" ;
     ants:structure_id 2008 ;
+    ants:structure_id_freesurfer 2008 ;
+    ants:structure_id_neuromorphometrics 2008 ;
     ants:unit "voxel" .
 
 ants:ants_000223 a ants:DataElement ;
@@ -2503,6 +2933,8 @@ ants:ants_000223 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-inferiorparietal" ;
     ants:structure_id 2008 ;
+    ants:structure_id_freesurfer 2008 ;
+    ants:structure_id_neuromorphometrics 2008 ;
     ants:unit "mm^3" .
 
 ants:ants_000224 a ants:DataElement ;
@@ -2514,6 +2946,8 @@ ants:ants_000224 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-inferiorparietal" ;
     ants:structure_id 2008 ;
+    ants:structure_id_freesurfer 2008 ;
+    ants:structure_id_neuromorphometrics 2008 ;
     ants:unit "mm^2" .
 
 ants:ants_000225 a ants:DataElement ;
@@ -2525,6 +2959,8 @@ ants:ants_000225 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-inferiortemporal" ;
     ants:structure_id 2009 ;
+    ants:structure_id_freesurfer 2009 ;
+    ants:structure_id_neuromorphometrics 2009 ;
     ants:unit "voxel" .
 
 ants:ants_000226 a ants:DataElement ;
@@ -2536,6 +2972,8 @@ ants:ants_000226 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-inferiortemporal" ;
     ants:structure_id 2009 ;
+    ants:structure_id_freesurfer 2009 ;
+    ants:structure_id_neuromorphometrics 2009 ;
     ants:unit "mm^3" .
 
 ants:ants_000227 a ants:DataElement ;
@@ -2547,6 +2985,8 @@ ants:ants_000227 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-inferiortemporal" ;
     ants:structure_id 2009 ;
+    ants:structure_id_freesurfer 2009 ;
+    ants:structure_id_neuromorphometrics 2009 ;
     ants:unit "mm^2" .
 
 ants:ants_000228 a ants:DataElement ;
@@ -2558,6 +2998,8 @@ ants:ants_000228 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-isthmuscingulate" ;
     ants:structure_id 2010 ;
+    ants:structure_id_freesurfer 2010 ;
+    ants:structure_id_neuromorphometrics 2010 ;
     ants:unit "voxel" .
 
 ants:ants_000229 a ants:DataElement ;
@@ -2569,6 +3011,8 @@ ants:ants_000229 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-isthmuscingulate" ;
     ants:structure_id 2010 ;
+    ants:structure_id_freesurfer 2010 ;
+    ants:structure_id_neuromorphometrics 2010 ;
     ants:unit "mm^3" .
 
 ants:ants_000230 a ants:DataElement ;
@@ -2580,6 +3024,8 @@ ants:ants_000230 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-isthmuscingulate" ;
     ants:structure_id 2010 ;
+    ants:structure_id_freesurfer 2010 ;
+    ants:structure_id_neuromorphometrics 2010 ;
     ants:unit "mm^2" .
 
 ants:ants_000231 a ants:DataElement ;
@@ -2591,6 +3037,8 @@ ants:ants_000231 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-lateraloccipital" ;
     ants:structure_id 2011 ;
+    ants:structure_id_freesurfer 2011 ;
+    ants:structure_id_neuromorphometrics 2011 ;
     ants:unit "voxel" .
 
 ants:ants_000232 a ants:DataElement ;
@@ -2602,6 +3050,8 @@ ants:ants_000232 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-lateraloccipital" ;
     ants:structure_id 2011 ;
+    ants:structure_id_freesurfer 2011 ;
+    ants:structure_id_neuromorphometrics 2011 ;
     ants:unit "mm^3" .
 
 ants:ants_000233 a ants:DataElement ;
@@ -2613,6 +3063,8 @@ ants:ants_000233 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-lateraloccipital" ;
     ants:structure_id 2011 ;
+    ants:structure_id_freesurfer 2011 ;
+    ants:structure_id_neuromorphometrics 2011 ;
     ants:unit "mm^2" .
 
 ants:ants_000234 a ants:DataElement ;
@@ -2624,6 +3076,8 @@ ants:ants_000234 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-lateralorbitofrontal" ;
     ants:structure_id 2012 ;
+    ants:structure_id_freesurfer 2012 ;
+    ants:structure_id_neuromorphometrics 2012 ;
     ants:unit "voxel" .
 
 ants:ants_000235 a ants:DataElement ;
@@ -2635,6 +3089,8 @@ ants:ants_000235 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-lateralorbitofrontal" ;
     ants:structure_id 2012 ;
+    ants:structure_id_freesurfer 2012 ;
+    ants:structure_id_neuromorphometrics 2012 ;
     ants:unit "mm^3" .
 
 ants:ants_000236 a ants:DataElement ;
@@ -2646,6 +3102,8 @@ ants:ants_000236 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-lateralorbitofrontal" ;
     ants:structure_id 2012 ;
+    ants:structure_id_freesurfer 2012 ;
+    ants:structure_id_neuromorphometrics 2012 ;
     ants:unit "mm^2" .
 
 ants:ants_000237 a ants:DataElement ;
@@ -2657,6 +3115,8 @@ ants:ants_000237 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-lingual" ;
     ants:structure_id 2013 ;
+    ants:structure_id_freesurfer 2013 ;
+    ants:structure_id_neuromorphometrics 2013 ;
     ants:unit "voxel" .
 
 ants:ants_000238 a ants:DataElement ;
@@ -2668,6 +3128,8 @@ ants:ants_000238 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-lingual" ;
     ants:structure_id 2013 ;
+    ants:structure_id_freesurfer 2013 ;
+    ants:structure_id_neuromorphometrics 2013 ;
     ants:unit "mm^3" .
 
 ants:ants_000239 a ants:DataElement ;
@@ -2679,6 +3141,8 @@ ants:ants_000239 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-lingual" ;
     ants:structure_id 2013 ;
+    ants:structure_id_freesurfer 2013 ;
+    ants:structure_id_neuromorphometrics 2013 ;
     ants:unit "mm^2" .
 
 ants:ants_000240 a ants:DataElement ;
@@ -2690,6 +3154,8 @@ ants:ants_000240 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-medialorbitofrontal" ;
     ants:structure_id 2014 ;
+    ants:structure_id_freesurfer 2014 ;
+    ants:structure_id_neuromorphometrics 2014 ;
     ants:unit "voxel" .
 
 ants:ants_000241 a ants:DataElement ;
@@ -2701,6 +3167,8 @@ ants:ants_000241 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-medialorbitofrontal" ;
     ants:structure_id 2014 ;
+    ants:structure_id_freesurfer 2014 ;
+    ants:structure_id_neuromorphometrics 2014 ;
     ants:unit "mm^3" .
 
 ants:ants_000242 a ants:DataElement ;
@@ -2712,6 +3180,8 @@ ants:ants_000242 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-medialorbitofrontal" ;
     ants:structure_id 2014 ;
+    ants:structure_id_freesurfer 2014 ;
+    ants:structure_id_neuromorphometrics 2014 ;
     ants:unit "mm^2" .
 
 ants:ants_000243 a ants:DataElement ;
@@ -2723,6 +3193,8 @@ ants:ants_000243 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-middletemporal" ;
     ants:structure_id 2015 ;
+    ants:structure_id_freesurfer 2015 ;
+    ants:structure_id_neuromorphometrics 2015 ;
     ants:unit "voxel" .
 
 ants:ants_000244 a ants:DataElement ;
@@ -2734,6 +3206,8 @@ ants:ants_000244 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-middletemporal" ;
     ants:structure_id 2015 ;
+    ants:structure_id_freesurfer 2015 ;
+    ants:structure_id_neuromorphometrics 2015 ;
     ants:unit "mm^3" .
 
 ants:ants_000245 a ants:DataElement ;
@@ -2745,6 +3219,8 @@ ants:ants_000245 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-middletemporal" ;
     ants:structure_id 2015 ;
+    ants:structure_id_freesurfer 2015 ;
+    ants:structure_id_neuromorphometrics 2015 ;
     ants:unit "mm^2" .
 
 ants:ants_000246 a ants:DataElement ;
@@ -2756,6 +3232,8 @@ ants:ants_000246 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-parahippocampal" ;
     ants:structure_id 2016 ;
+    ants:structure_id_freesurfer 2016 ;
+    ants:structure_id_neuromorphometrics 2016 ;
     ants:unit "voxel" .
 
 ants:ants_000247 a ants:DataElement ;
@@ -2767,6 +3245,8 @@ ants:ants_000247 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-parahippocampal" ;
     ants:structure_id 2016 ;
+    ants:structure_id_freesurfer 2016 ;
+    ants:structure_id_neuromorphometrics 2016 ;
     ants:unit "mm^3" .
 
 ants:ants_000248 a ants:DataElement ;
@@ -2778,6 +3258,8 @@ ants:ants_000248 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-parahippocampal" ;
     ants:structure_id 2016 ;
+    ants:structure_id_freesurfer 2016 ;
+    ants:structure_id_neuromorphometrics 2016 ;
     ants:unit "mm^2" .
 
 ants:ants_000249 a ants:DataElement ;
@@ -2789,6 +3271,8 @@ ants:ants_000249 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-paracentral" ;
     ants:structure_id 2017 ;
+    ants:structure_id_freesurfer 2017 ;
+    ants:structure_id_neuromorphometrics 2017 ;
     ants:unit "voxel" .
 
 ants:ants_000250 a ants:DataElement ;
@@ -2800,6 +3284,8 @@ ants:ants_000250 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-paracentral" ;
     ants:structure_id 2017 ;
+    ants:structure_id_freesurfer 2017 ;
+    ants:structure_id_neuromorphometrics 2017 ;
     ants:unit "mm^3" .
 
 ants:ants_000251 a ants:DataElement ;
@@ -2811,6 +3297,8 @@ ants:ants_000251 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-paracentral" ;
     ants:structure_id 2017 ;
+    ants:structure_id_freesurfer 2017 ;
+    ants:structure_id_neuromorphometrics 2017 ;
     ants:unit "mm^2" .
 
 ants:ants_000252 a ants:DataElement ;
@@ -2822,6 +3310,8 @@ ants:ants_000252 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-parsopercularis" ;
     ants:structure_id 2018 ;
+    ants:structure_id_freesurfer 2018 ;
+    ants:structure_id_neuromorphometrics 2018 ;
     ants:unit "voxel" .
 
 ants:ants_000253 a ants:DataElement ;
@@ -2833,6 +3323,8 @@ ants:ants_000253 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-parsopercularis" ;
     ants:structure_id 2018 ;
+    ants:structure_id_freesurfer 2018 ;
+    ants:structure_id_neuromorphometrics 2018 ;
     ants:unit "mm^3" .
 
 ants:ants_000254 a ants:DataElement ;
@@ -2844,6 +3336,8 @@ ants:ants_000254 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-parsopercularis" ;
     ants:structure_id 2018 ;
+    ants:structure_id_freesurfer 2018 ;
+    ants:structure_id_neuromorphometrics 2018 ;
     ants:unit "mm^2" .
 
 ants:ants_000255 a ants:DataElement ;
@@ -2855,6 +3349,8 @@ ants:ants_000255 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-parsorbitalis" ;
     ants:structure_id 2019 ;
+    ants:structure_id_freesurfer 2019 ;
+    ants:structure_id_neuromorphometrics 2019 ;
     ants:unit "voxel" .
 
 ants:ants_000256 a ants:DataElement ;
@@ -2866,6 +3362,8 @@ ants:ants_000256 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-parsorbitalis" ;
     ants:structure_id 2019 ;
+    ants:structure_id_freesurfer 2019 ;
+    ants:structure_id_neuromorphometrics 2019 ;
     ants:unit "mm^3" .
 
 ants:ants_000257 a ants:DataElement ;
@@ -2877,6 +3375,8 @@ ants:ants_000257 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-parsorbitalis" ;
     ants:structure_id 2019 ;
+    ants:structure_id_freesurfer 2019 ;
+    ants:structure_id_neuromorphometrics 2019 ;
     ants:unit "mm^2" .
 
 ants:ants_000258 a ants:DataElement ;
@@ -2888,6 +3388,8 @@ ants:ants_000258 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-parstriangularis" ;
     ants:structure_id 2020 ;
+    ants:structure_id_freesurfer 2020 ;
+    ants:structure_id_neuromorphometrics 2020 ;
     ants:unit "voxel" .
 
 ants:ants_000259 a ants:DataElement ;
@@ -2899,6 +3401,8 @@ ants:ants_000259 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-parstriangularis" ;
     ants:structure_id 2020 ;
+    ants:structure_id_freesurfer 2020 ;
+    ants:structure_id_neuromorphometrics 2020 ;
     ants:unit "mm^3" .
 
 ants:ants_000260 a ants:DataElement ;
@@ -2910,6 +3414,8 @@ ants:ants_000260 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-parstriangularis" ;
     ants:structure_id 2020 ;
+    ants:structure_id_freesurfer 2020 ;
+    ants:structure_id_neuromorphometrics 2020 ;
     ants:unit "mm^2" .
 
 ants:ants_000261 a ants:DataElement ;
@@ -2921,6 +3427,8 @@ ants:ants_000261 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-pericalcarine" ;
     ants:structure_id 2021 ;
+    ants:structure_id_freesurfer 2021 ;
+    ants:structure_id_neuromorphometrics 2021 ;
     ants:unit "voxel" .
 
 ants:ants_000262 a ants:DataElement ;
@@ -2932,6 +3440,8 @@ ants:ants_000262 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-pericalcarine" ;
     ants:structure_id 2021 ;
+    ants:structure_id_freesurfer 2021 ;
+    ants:structure_id_neuromorphometrics 2021 ;
     ants:unit "mm^3" .
 
 ants:ants_000263 a ants:DataElement ;
@@ -2943,6 +3453,8 @@ ants:ants_000263 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-pericalcarine" ;
     ants:structure_id 2021 ;
+    ants:structure_id_freesurfer 2021 ;
+    ants:structure_id_neuromorphometrics 2021 ;
     ants:unit "mm^2" .
 
 ants:ants_000264 a ants:DataElement ;
@@ -2954,6 +3466,8 @@ ants:ants_000264 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-postcentral" ;
     ants:structure_id 2022 ;
+    ants:structure_id_freesurfer 2022 ;
+    ants:structure_id_neuromorphometrics 2022 ;
     ants:unit "voxel" .
 
 ants:ants_000265 a ants:DataElement ;
@@ -2965,6 +3479,8 @@ ants:ants_000265 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-postcentral" ;
     ants:structure_id 2022 ;
+    ants:structure_id_freesurfer 2022 ;
+    ants:structure_id_neuromorphometrics 2022 ;
     ants:unit "mm^3" .
 
 ants:ants_000266 a ants:DataElement ;
@@ -2976,6 +3492,8 @@ ants:ants_000266 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-postcentral" ;
     ants:structure_id 2022 ;
+    ants:structure_id_freesurfer 2022 ;
+    ants:structure_id_neuromorphometrics 2022 ;
     ants:unit "mm^2" .
 
 ants:ants_000267 a ants:DataElement ;
@@ -2987,6 +3505,8 @@ ants:ants_000267 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-posteriorcingulate" ;
     ants:structure_id 2023 ;
+    ants:structure_id_freesurfer 2023 ;
+    ants:structure_id_neuromorphometrics 2023 ;
     ants:unit "voxel" .
 
 ants:ants_000268 a ants:DataElement ;
@@ -2998,6 +3518,8 @@ ants:ants_000268 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-posteriorcingulate" ;
     ants:structure_id 2023 ;
+    ants:structure_id_freesurfer 2023 ;
+    ants:structure_id_neuromorphometrics 2023 ;
     ants:unit "mm^3" .
 
 ants:ants_000269 a ants:DataElement ;
@@ -3009,6 +3531,8 @@ ants:ants_000269 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-posteriorcingulate" ;
     ants:structure_id 2023 ;
+    ants:structure_id_freesurfer 2023 ;
+    ants:structure_id_neuromorphometrics 2023 ;
     ants:unit "mm^2" .
 
 ants:ants_000270 a ants:DataElement ;
@@ -3020,6 +3544,8 @@ ants:ants_000270 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-precentral" ;
     ants:structure_id 2024 ;
+    ants:structure_id_freesurfer 2024 ;
+    ants:structure_id_neuromorphometrics 2024 ;
     ants:unit "voxel" .
 
 ants:ants_000271 a ants:DataElement ;
@@ -3031,6 +3557,8 @@ ants:ants_000271 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-precentral" ;
     ants:structure_id 2024 ;
+    ants:structure_id_freesurfer 2024 ;
+    ants:structure_id_neuromorphometrics 2024 ;
     ants:unit "mm^3" .
 
 ants:ants_000272 a ants:DataElement ;
@@ -3042,6 +3570,8 @@ ants:ants_000272 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-precentral" ;
     ants:structure_id 2024 ;
+    ants:structure_id_freesurfer 2024 ;
+    ants:structure_id_neuromorphometrics 2024 ;
     ants:unit "mm^2" .
 
 ants:ants_000273 a ants:DataElement ;
@@ -3053,6 +3583,8 @@ ants:ants_000273 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-precuneus" ;
     ants:structure_id 2025 ;
+    ants:structure_id_freesurfer 2025 ;
+    ants:structure_id_neuromorphometrics 2025 ;
     ants:unit "voxel" .
 
 ants:ants_000274 a ants:DataElement ;
@@ -3064,6 +3596,8 @@ ants:ants_000274 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-precuneus" ;
     ants:structure_id 2025 ;
+    ants:structure_id_freesurfer 2025 ;
+    ants:structure_id_neuromorphometrics 2025 ;
     ants:unit "mm^3" .
 
 ants:ants_000275 a ants:DataElement ;
@@ -3075,6 +3609,8 @@ ants:ants_000275 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-precuneus" ;
     ants:structure_id 2025 ;
+    ants:structure_id_freesurfer 2025 ;
+    ants:structure_id_neuromorphometrics 2025 ;
     ants:unit "mm^2" .
 
 ants:ants_000276 a ants:DataElement ;
@@ -3086,6 +3622,8 @@ ants:ants_000276 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-rostralanteriorcingulate" ;
     ants:structure_id 2026 ;
+    ants:structure_id_freesurfer 2026 ;
+    ants:structure_id_neuromorphometrics 2026 ;
     ants:unit "voxel" .
 
 ants:ants_000277 a ants:DataElement ;
@@ -3097,6 +3635,8 @@ ants:ants_000277 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-rostralanteriorcingulate" ;
     ants:structure_id 2026 ;
+    ants:structure_id_freesurfer 2026 ;
+    ants:structure_id_neuromorphometrics 2026 ;
     ants:unit "mm^3" .
 
 ants:ants_000278 a ants:DataElement ;
@@ -3108,6 +3648,8 @@ ants:ants_000278 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-rostralanteriorcingulate" ;
     ants:structure_id 2026 ;
+    ants:structure_id_freesurfer 2026 ;
+    ants:structure_id_neuromorphometrics 2026 ;
     ants:unit "mm^2" .
 
 ants:ants_000279 a ants:DataElement ;
@@ -3119,6 +3661,8 @@ ants:ants_000279 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-rostralmiddlefrontal" ;
     ants:structure_id 2027 ;
+    ants:structure_id_freesurfer 2027 ;
+    ants:structure_id_neuromorphometrics 2027 ;
     ants:unit "voxel" .
 
 ants:ants_000280 a ants:DataElement ;
@@ -3130,6 +3674,8 @@ ants:ants_000280 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-rostralmiddlefrontal" ;
     ants:structure_id 2027 ;
+    ants:structure_id_freesurfer 2027 ;
+    ants:structure_id_neuromorphometrics 2027 ;
     ants:unit "mm^3" .
 
 ants:ants_000281 a ants:DataElement ;
@@ -3141,6 +3687,8 @@ ants:ants_000281 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-rostralmiddlefrontal" ;
     ants:structure_id 2027 ;
+    ants:structure_id_freesurfer 2027 ;
+    ants:structure_id_neuromorphometrics 2027 ;
     ants:unit "mm^2" .
 
 ants:ants_000282 a ants:DataElement ;
@@ -3152,6 +3700,8 @@ ants:ants_000282 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-superiorfrontal" ;
     ants:structure_id 2028 ;
+    ants:structure_id_freesurfer 2028 ;
+    ants:structure_id_neuromorphometrics 2028 ;
     ants:unit "voxel" .
 
 ants:ants_000283 a ants:DataElement ;
@@ -3163,6 +3713,8 @@ ants:ants_000283 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-superiorfrontal" ;
     ants:structure_id 2028 ;
+    ants:structure_id_freesurfer 2028 ;
+    ants:structure_id_neuromorphometrics 2028 ;
     ants:unit "mm^3" .
 
 ants:ants_000284 a ants:DataElement ;
@@ -3174,6 +3726,8 @@ ants:ants_000284 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-superiorfrontal" ;
     ants:structure_id 2028 ;
+    ants:structure_id_freesurfer 2028 ;
+    ants:structure_id_neuromorphometrics 2028 ;
     ants:unit "mm^2" .
 
 ants:ants_000285 a ants:DataElement ;
@@ -3185,6 +3739,8 @@ ants:ants_000285 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-superiorparietal" ;
     ants:structure_id 2029 ;
+    ants:structure_id_freesurfer 2029 ;
+    ants:structure_id_neuromorphometrics 2029 ;
     ants:unit "voxel" .
 
 ants:ants_000286 a ants:DataElement ;
@@ -3196,6 +3752,8 @@ ants:ants_000286 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-superiorparietal" ;
     ants:structure_id 2029 ;
+    ants:structure_id_freesurfer 2029 ;
+    ants:structure_id_neuromorphometrics 2029 ;
     ants:unit "mm^3" .
 
 ants:ants_000287 a ants:DataElement ;
@@ -3207,6 +3765,8 @@ ants:ants_000287 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-superiorparietal" ;
     ants:structure_id 2029 ;
+    ants:structure_id_freesurfer 2029 ;
+    ants:structure_id_neuromorphometrics 2029 ;
     ants:unit "mm^2" .
 
 ants:ants_000288 a ants:DataElement ;
@@ -3218,6 +3778,8 @@ ants:ants_000288 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-superiortemporal" ;
     ants:structure_id 2030 ;
+    ants:structure_id_freesurfer 2030 ;
+    ants:structure_id_neuromorphometrics 2030 ;
     ants:unit "voxel" .
 
 ants:ants_000289 a ants:DataElement ;
@@ -3229,6 +3791,8 @@ ants:ants_000289 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-superiortemporal" ;
     ants:structure_id 2030 ;
+    ants:structure_id_freesurfer 2030 ;
+    ants:structure_id_neuromorphometrics 2030 ;
     ants:unit "mm^3" .
 
 ants:ants_000290 a ants:DataElement ;
@@ -3240,6 +3804,8 @@ ants:ants_000290 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-superiortemporal" ;
     ants:structure_id 2030 ;
+    ants:structure_id_freesurfer 2030 ;
+    ants:structure_id_neuromorphometrics 2030 ;
     ants:unit "mm^2" .
 
 ants:ants_000291 a ants:DataElement ;
@@ -3251,6 +3817,8 @@ ants:ants_000291 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-supramarginal" ;
     ants:structure_id 2031 ;
+    ants:structure_id_freesurfer 2031 ;
+    ants:structure_id_neuromorphometrics 2031 ;
     ants:unit "voxel" .
 
 ants:ants_000292 a ants:DataElement ;
@@ -3262,6 +3830,8 @@ ants:ants_000292 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-supramarginal" ;
     ants:structure_id 2031 ;
+    ants:structure_id_freesurfer 2031 ;
+    ants:structure_id_neuromorphometrics 2031 ;
     ants:unit "mm^3" .
 
 ants:ants_000293 a ants:DataElement ;
@@ -3273,6 +3843,8 @@ ants:ants_000293 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-supramarginal" ;
     ants:structure_id 2031 ;
+    ants:structure_id_freesurfer 2031 ;
+    ants:structure_id_neuromorphometrics 2031 ;
     ants:unit "mm^2" .
 
 ants:ants_000294 a ants:DataElement ;
@@ -3284,6 +3856,8 @@ ants:ants_000294 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-transversetemporal" ;
     ants:structure_id 2034 ;
+    ants:structure_id_freesurfer 2034 ;
+    ants:structure_id_neuromorphometrics 2034 ;
     ants:unit "voxel" .
 
 ants:ants_000295 a ants:DataElement ;
@@ -3295,6 +3869,8 @@ ants:ants_000295 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-transversetemporal" ;
     ants:structure_id 2034 ;
+    ants:structure_id_freesurfer 2034 ;
+    ants:structure_id_neuromorphometrics 2034 ;
     ants:unit "mm^3" .
 
 ants:ants_000296 a ants:DataElement ;
@@ -3306,6 +3882,8 @@ ants:ants_000296 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-transversetemporal" ;
     ants:structure_id 2034 ;
+    ants:structure_id_freesurfer 2034 ;
+    ants:structure_id_neuromorphometrics 2034 ;
     ants:unit "mm^2" .
 
 ants:ants_000297 a ants:DataElement ;
@@ -3317,6 +3895,8 @@ ants:ants_000297 a ants:DataElement ;
     ants:measure "VolumeInVoxels" ;
     ants:structure "ctx-rh-insula" ;
     ants:structure_id 2035 ;
+    ants:structure_id_freesurfer 2035 ;
+    ants:structure_id_neuromorphometrics 2035 ;
     ants:unit "voxel" .
 
 ants:ants_000298 a ants:DataElement ;
@@ -3328,6 +3908,8 @@ ants:ants_000298 a ants:DataElement ;
     ants:measure "Volume" ;
     ants:structure "ctx-rh-insula" ;
     ants:structure_id 2035 ;
+    ants:structure_id_freesurfer 2035 ;
+    ants:structure_id_neuromorphometrics 2035 ;
     ants:unit "mm^3" .
 
 ants:ants_000299 a ants:DataElement ;
@@ -3339,6 +3921,754 @@ ants:ants_000299 a ants:DataElement ;
     ants:measure "SurfaceAreaInMillimetersSquared" ;
     ants:structure "ctx-rh-insula" ;
     ants:structure_id 2035 ;
+    ants:structure_id_freesurfer 2035 ;
+    ants:structure_id_neuromorphometrics 2035 ;
+    ants:unit "mm^2" .
+
+ants:ants_000300 a ants:DataElement ;
+    rdfs:label "5th-Ventricle VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasUnit "voxel" ;
+    nidm:isAbout uberon:0004682 ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "5th-Ventricle" ;
+    ants:structure_id 72 ;
+    ants:structure_id_freesurfer 72 ;
+    ants:structure_id_neuromorphometrics 15 ;
+    ants:unit "voxel" .
+
+ants:ants_000301 a ants:DataElement ;
+    rdfs:label "5th-Ventricle Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasUnit "mm^3" ;
+    nidm:isAbout uberon:0004682 ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "5th-Ventricle" ;
+    ants:structure_id 72 ;
+    ants:structure_id_freesurfer 72 ;
+    ants:structure_id_neuromorphometrics 15 ;
+    ants:unit "mm^3" .
+
+ants:ants_000302 a ants:DataElement ;
+    rdfs:label "Left-choroid-plexus VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Left" ;
+    nidm:hasUnit "voxel" ;
+    nidm:isAbout uberon:0001886 ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "Left-choroid-plexus" ;
+    ants:structure_id 31 ;
+    ants:structure_id_freesurfer 31 ;
+    ants:unit "voxel" .
+
+ants:ants_000303 a ants:DataElement ;
+    rdfs:label "Left-choroid-plexus Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Left" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:isAbout uberon:0001886 ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "Left-choroid-plexus" ;
+    ants:structure_id 31 ;
+    ants:structure_id_freesurfer 31 ;
+    ants:unit "mm^3" .
+
+ants:ants_000304 a ants:DataElement ;
+    rdfs:label "Right-choroid-plexus VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "voxel" ;
+    nidm:isAbout uberon:0001886 ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "Right-choroid-plexus" ;
+    ants:structure_id 63 ;
+    ants:structure_id_freesurfer 63 ;
+    ants:unit "voxel" .
+
+ants:ants_000305 a ants:DataElement ;
+    rdfs:label "Right-choroid-plexus Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:isAbout uberon:0001886 ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "Right-choroid-plexus" ;
+    ants:structure_id 63 ;
+    ants:structure_id_freesurfer 63 ;
+    ants:unit "mm^3" .
+
+ants:ants_000306 a ants:DataElement ;
+    rdfs:label "Right-Thalamus VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "voxel" ;
+    nidm:isAbout uberon:0001897 ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "Right-Thalamus" ;
+    ants:structure_id 48 ;
+    ants:structure_id_freesurfer 48 ;
+    ants:unit "voxel" .
+
+ants:ants_000307 a ants:DataElement ;
+    rdfs:label "Right-Thalamus Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:isAbout uberon:0001897 ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "Right-Thalamus" ;
+    ants:structure_id 48 ;
+    ants:structure_id_freesurfer 48 ;
+    ants:unit "mm^3" .
+
+ants:ants_000308 a ants:DataElement ;
+    rdfs:label "Right-Substancia-Nigra VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "voxel" ;
+    nidm:isAbout uberon:0002038 ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "Right-Substancia-Nigra" ;
+    ants:structure_id 71 ;
+    ants:structure_id_freesurfer 59 ;
+    ants:unit "voxel" .
+
+ants:ants_000309 a ants:DataElement ;
+    rdfs:label "Right-Substancia-Nigra Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:isAbout uberon:0002038 ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "Right-Substancia-Nigra" ;
+    ants:structure_id 71 ;
+    ants:structure_id_freesurfer 59 ;
+    ants:unit "mm^3" .
+
+ants:ants_000310 a ants:DataElement ;
+    rdfs:label "Right-Cerebellum-Cortex VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "voxel" ;
+    nidm:isAbout uberon:0002129 ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "Right-Cerebellum-Cortex" ;
+    ants:structure_id 8 ;
+    ants:structure_id_freesurfer 47 ;
+    ants:unit "voxel" .
+
+ants:ants_000311 a ants:DataElement ;
+    rdfs:label "Right-Cerebellum-Cortex Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:isAbout uberon:0002129 ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "Right-Cerebellum-Cortex" ;
+    ants:structure_id 8 ;
+    ants:structure_id_freesurfer 47 ;
+    ants:unit "mm^3" .
+
+ants:ants_000312 a ants:DataElement ;
+    rdfs:label "Right-Cerebral-Exterior VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "voxel" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "Right-Cerebral-Exterior" ;
+    ants:structure_id 24 ;
+    ants:structure_id_freesurfer 40 ;
+    ants:unit "voxel" .
+
+ants:ants_000313 a ants:DataElement ;
+    rdfs:label "Right-Cerebral-Exterior Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "Right-Cerebral-Exterior" ;
+    ants:structure_id 24 ;
+    ants:structure_id_freesurfer 40 ;
+    ants:unit "mm^3" .
+
+ants:ants_000314 a ants:DataElement ;
+    rdfs:label "Right-Cerebral-White-Matter VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "voxel" ;
+    nidm:isAbout uberon:0002437 ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "Right-Cerebral-White-Matter" ;
+    ants:structure_id 41 ;
+    ants:structure_id_freesurfer 41 ;
+    ants:unit "voxel" .
+
+ants:ants_000315 a ants:DataElement ;
+    rdfs:label "Right-Cerebral-White-Matter Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:isAbout uberon:0002437 ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "Right-Cerebral-White-Matter" ;
+    ants:structure_id 41 ;
+    ants:structure_id_freesurfer 41 ;
+    ants:unit "mm^3" .
+
+ants:ants_000316 a ants:DataElement ;
+    rdfs:label "Right-Insula VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "voxel" ;
+    nidm:isAbout uberon:0002012 ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "Right-Insula" ;
+    ants:structure_id 47 ;
+    ants:structure_id_freesurfer 55 ;
+    ants:unit "voxel" .
+
+ants:ants_000317 a ants:DataElement ;
+    rdfs:label "Right-Insula Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:isAbout uberon:0002012 ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "Right-Insula" ;
+    ants:structure_id 47 ;
+    ants:structure_id_freesurfer 55 ;
+    ants:unit "mm^3" .
+
+ants:ants_000318 a ants:DataElement ;
+    rdfs:label "Right-Operculum VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "voxel" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "Right-Operculum" ;
+    ants:structure_id 65 ;
+    ants:structure_id_freesurfer 56 ;
+    ants:unit "voxel" .
+
+ants:ants_000319 a ants:DataElement ;
+    rdfs:label "Right-Operculum Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "Right-Operculum" ;
+    ants:structure_id 65 ;
+    ants:structure_id_freesurfer 56 ;
+    ants:unit "mm^3" .
+
+ants:ants_000320 a ants:DataElement ;
+    rdfs:label "Left-Aorg VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Left" ;
+    nidm:hasUnit "voxel" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "Left-Aorg" ;
+    ants:structure_id 11132 ;
+    ants:structure_id_freesurfer 39 ;
+    ants:unit "voxel" .
+
+ants:ants_000321 a ants:DataElement ;
+    rdfs:label "Left-Aorg Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Left" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "Left-Aorg" ;
+    ants:structure_id 11132 ;
+    ants:structure_id_freesurfer 39 ;
+    ants:unit "mm^3" .
+
+ants:ants_000322 a ants:DataElement ;
+    rdfs:label "Right-Aorg VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "voxel" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "Right-Aorg" ;
+    ants:structure_id 12132 ;
+    ants:structure_id_freesurfer 71 ;
+    ants:unit "voxel" .
+
+ants:ants_000323 a ants:DataElement ;
+    rdfs:label "Right-Aorg Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "Right-Aorg" ;
+    ants:structure_id 12132 ;
+    ants:structure_id_freesurfer 71 ;
+    ants:unit "mm^3" .
+
+ants:ants_000324 a ants:DataElement ;
+    rdfs:label "Left-F3orb VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Left" ;
+    nidm:hasUnit "voxel" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "Left-F3orb" ;
+    ants:structure_id 11136 ;
+    ants:structure_id_freesurfer 32 ;
+    ants:unit "voxel" .
+
+ants:ants_000325 a ants:DataElement ;
+    rdfs:label "Left-F3orb Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Left" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "Left-F3orb" ;
+    ants:structure_id 11136 ;
+    ants:structure_id_freesurfer 32 ;
+    ants:unit "mm^3" .
+
+ants:ants_000326 a ants:DataElement ;
+    rdfs:label "Right-F3orb VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "voxel" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "Right-F3orb" ;
+    ants:structure_id 12136 ;
+    ants:structure_id_freesurfer 64 ;
+    ants:unit "voxel" .
+
+ants:ants_000327 a ants:DataElement ;
+    rdfs:label "Right-F3orb Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "Right-F3orb" ;
+    ants:structure_id 12136 ;
+    ants:structure_id_freesurfer 64 ;
+    ants:unit "mm^3" .
+
+ants:ants_000328 a ants:DataElement ;
+    rdfs:label "Left-Porg VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Left" ;
+    nidm:hasUnit "voxel" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "Left-Porg" ;
+    ants:structure_id 11133 ;
+    ants:structure_id_freesurfer 38 ;
+    ants:unit "voxel" .
+
+ants:ants_000329 a ants:DataElement ;
+    rdfs:label "Left-Porg Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Left" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "Left-Porg" ;
+    ants:structure_id 11133 ;
+    ants:structure_id_freesurfer 38 ;
+    ants:unit "mm^3" .
+
+ants:ants_000330 a ants:DataElement ;
+    rdfs:label "Left-mOg VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Left" ;
+    nidm:hasUnit "voxel" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "Left-mOg" ;
+    ants:structure_id 11139 ;
+    ants:structure_id_freesurfer 35 ;
+    ants:unit "voxel" .
+
+ants:ants_000331 a ants:DataElement ;
+    rdfs:label "Left-mOg Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Left" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "Left-mOg" ;
+    ants:structure_id 11139 ;
+    ants:structure_id_freesurfer 35 ;
+    ants:unit "mm^3" .
+
+ants:ants_000332 a ants:DataElement ;
+    rdfs:label "Left-pOg VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Left" ;
+    nidm:hasUnit "voxel" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "Left-pOg" ;
+    ants:structure_id 11140 ;
+    ants:structure_id_freesurfer 36 ;
+    ants:unit "voxel" .
+
+ants:ants_000333 a ants:DataElement ;
+    rdfs:label "Left-pOg Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Left" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "Left-pOg" ;
+    ants:structure_id 11140 ;
+    ants:structure_id_freesurfer 36 ;
+    ants:unit "mm^3" .
+
+ants:ants_000334 a ants:DataElement ;
+    rdfs:label "Left-Interior VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Left" ;
+    nidm:hasUnit "voxel" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "Left-Interior" ;
+    ants:structure_id 11146 ;
+    ants:structure_id_freesurfer 73 ;
+    ants:unit "voxel" .
+
+ants:ants_000335 a ants:DataElement ;
+    rdfs:label "Left-Interior Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Left" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "Left-Interior" ;
+    ants:structure_id 11146 ;
+    ants:structure_id_freesurfer 73 ;
+    ants:unit "mm^3" .
+
+ants:ants_000336 a ants:DataElement ;
+    rdfs:label "Right-Interior VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "voxel" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "Right-Interior" ;
+    ants:structure_id 12146 ;
+    ants:structure_id_freesurfer 74 ;
+    ants:unit "voxel" .
+
+ants:ants_000337 a ants:DataElement ;
+    rdfs:label "Right-Interior Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "Right-Interior" ;
+    ants:structure_id 12146 ;
+    ants:structure_id_freesurfer 74 ;
+    ants:unit "mm^3" .
+
+ants:ants_000338 a ants:DataElement ;
+    rdfs:label "Left-Stellate VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Left" ;
+    nidm:hasUnit "voxel" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "Left-Stellate" ;
+    ants:structure_id 11147 ;
+    ants:structure_id_freesurfer 37 ;
+    ants:unit "voxel" .
+
+ants:ants_000339 a ants:DataElement ;
+    rdfs:label "Left-Stellate Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Left" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "Left-Stellate" ;
+    ants:structure_id 11147 ;
+    ants:structure_id_freesurfer 37 ;
+    ants:unit "mm^3" .
+
+ants:ants_000340 a ants:DataElement ;
+    rdfs:label "Right-Stellate VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "voxel" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "Right-Stellate" ;
+    ants:structure_id 12147 ;
+    ants:structure_id_freesurfer 69 ;
+    ants:unit "voxel" .
+
+ants:ants_000341 a ants:DataElement ;
+    rdfs:label "Right-Stellate Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "Right-Stellate" ;
+    ants:structure_id 12147 ;
+    ants:structure_id_freesurfer 69 ;
+    ants:unit "mm^3" .
+
+ants:ants_000342 a ants:DataElement ;
+    rdfs:label "Right-Lesion VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "voxel" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "Right-Lesion" ;
+    ants:structure_id 77 ;
+    ants:structure_id_freesurfer 57 ;
+    ants:unit "voxel" .
+
+ants:ants_000343 a ants:DataElement ;
+    rdfs:label "Right-Lesion Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "Right-Lesion" ;
+    ants:structure_id 77 ;
+    ants:structure_id_freesurfer 57 ;
+    ants:unit "mm^3" .
+
+ants:ants_000344 a ants:DataElement ;
+    rdfs:label "Right-undetermined VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "voxel" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "Right-undetermined" ;
+    ants:structure_id 80 ;
+    ants:structure_id_freesurfer 61 ;
+    ants:unit "voxel" .
+
+ants:ants_000345 a ants:DataElement ;
+    rdfs:label "Right-undetermined Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "Right-undetermined" ;
+    ants:structure_id 80 ;
+    ants:structure_id_freesurfer 61 ;
+    ants:unit "mm^3" .
+
+ants:ants_000346 a ants:DataElement ;
+    rdfs:label "ctx-rh-temporalpole VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "voxel" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "ctx-rh-temporalpole" ;
+    ants:structure_id 2033 ;
+    ants:structure_id_freesurfer 2033 ;
+    ants:structure_id_neuromorphometrics 2033 ;
+    ants:unit "voxel" .
+
+ants:ants_000347 a ants:DataElement ;
+    rdfs:label "ctx-rh-temporalpole Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "ctx-rh-temporalpole" ;
+    ants:structure_id 2033 ;
+    ants:structure_id_freesurfer 2033 ;
+    ants:structure_id_neuromorphometrics 2033 ;
+    ants:unit "mm^3" .
+
+ants:ants_000348 a ants:DataElement ;
+    rdfs:label "CSF Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasUnit "mm^3" ;
+    nidm:isAbout uberon:0001359 ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "CSF" ;
+    ants:structure_id 24 ;
+    ants:structure_id_freesurfer 24 ;
+    ants:structure_id_neuromorphometrics 46 ;
+    ants:unit "mm^3" .
+
+ants:ants_000349 a ants:DataElement ;
+    rdfs:label "ctx-lh-frontalpole VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Left" ;
+    nidm:hasUnit "voxel" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "ctx-lh-frontalpole" ;
+    ants:structure_id 1032 ;
+    ants:structure_id_freesurfer 1032 ;
+    ants:structure_id_neuromorphometrics 1032 ;
+    ants:unit "voxel" .
+
+ants:ants_000350 a ants:DataElement ;
+    rdfs:label "ctx-lh-frontalpole Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Left" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "ctx-lh-frontalpole" ;
+    ants:structure_id 1032 ;
+    ants:structure_id_freesurfer 1032 ;
+    ants:structure_id_neuromorphometrics 1032 ;
+    ants:unit "mm^3" .
+
+ants:ants_000351 a ants:DataElement ;
+    rdfs:label "ctx-lh-frontalpole SurfaceAreaInMillimetersSquared (mm^2)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Left" ;
+    nidm:hasUnit "mm^2" ;
+    nidm:measureOf <http://purl.obolibrary.org/obo/PATO_0001323> ;
+    ants:measure "SurfaceAreaInMillimetersSquared" ;
+    ants:structure "ctx-lh-frontalpole" ;
+    ants:structure_id 1032 ;
+    ants:structure_id_freesurfer 1032 ;
+    ants:structure_id_neuromorphometrics 1032 ;
+    ants:unit "mm^2" .
+
+ants:ants_000352 a ants:DataElement ;
+    rdfs:label "ctx-lh-temporalpole VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Left" ;
+    nidm:hasUnit "voxel" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "ctx-lh-temporalpole" ;
+    ants:structure_id 1033 ;
+    ants:structure_id_freesurfer 1033 ;
+    ants:structure_id_neuromorphometrics 1033 ;
+    ants:unit "voxel" .
+
+ants:ants_000353 a ants:DataElement ;
+    rdfs:label "ctx-lh-temporalpole Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Left" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "ctx-lh-temporalpole" ;
+    ants:structure_id 1033 ;
+    ants:structure_id_freesurfer 1033 ;
+    ants:structure_id_neuromorphometrics 1033 ;
+    ants:unit "mm^3" .
+
+ants:ants_000354 a ants:DataElement ;
+    rdfs:label "ctx-lh-temporalpole SurfaceAreaInMillimetersSquared (mm^2)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Left" ;
+    nidm:hasUnit "mm^2" ;
+    nidm:measureOf <http://purl.obolibrary.org/obo/PATO_0001323> ;
+    ants:measure "SurfaceAreaInMillimetersSquared" ;
+    ants:structure "ctx-lh-temporalpole" ;
+    ants:structure_id 1033 ;
+    ants:structure_id_freesurfer 1033 ;
+    ants:structure_id_neuromorphometrics 1033 ;
+    ants:unit "mm^2" .
+
+ants:ants_000355 a ants:DataElement ;
+    rdfs:label "ctx-rh-frontalpole VolumeInVoxels (voxel)" ;
+    nidm:datumType ilx:0102597 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "voxel" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "VolumeInVoxels" ;
+    ants:structure "ctx-rh-frontalpole" ;
+    ants:structure_id 2032 ;
+    ants:structure_id_freesurfer 2032 ;
+    ants:structure_id_neuromorphometrics 2032 ;
+    ants:unit "voxel" .
+
+ants:ants_000356 a ants:DataElement ;
+    rdfs:label "ctx-rh-frontalpole Volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "mm^3" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "ctx-rh-frontalpole" ;
+    ants:structure_id 2032 ;
+    ants:structure_id_freesurfer 2032 ;
+    ants:structure_id_neuromorphometrics 2032 ;
+    ants:unit "mm^3" .
+
+ants:ants_000357 a ants:DataElement ;
+    rdfs:label "ctx-rh-frontalpole SurfaceAreaInMillimetersSquared (mm^2)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "mm^2" ;
+    nidm:measureOf <http://purl.obolibrary.org/obo/PATO_0001323> ;
+    ants:measure "SurfaceAreaInMillimetersSquared" ;
+    ants:structure "ctx-rh-frontalpole" ;
+    ants:structure_id 2032 ;
+    ants:structure_id_freesurfer 2032 ;
+    ants:structure_id_neuromorphometrics 2032 ;
+    ants:unit "mm^2" .
+
+ants:ants_000358 a ants:DataElement ;
+    rdfs:label "LABELVOL: sum of the labelled structure volumes, not a brain volume (mm^3)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasUnit "mm^3" ;
+    nidm:measureOf ilx:0112559 ;
+    ants:measure "Volume" ;
+    ants:structure "LABELVOL" ;
+    ants:unit "mm^3" .
+
+ants:ants_000359 a ants:DataElement ;
+    rdfs:label "ctx-rh-temporalpole SurfaceAreaInMillimetersSquared (mm^2)" ;
+    nidm:datumType ilx:0738276 ;
+    nidm:hasLaterality "Right" ;
+    nidm:hasUnit "mm^2" ;
+    nidm:measureOf <http://purl.obolibrary.org/obo/PATO_0001323> ;
+    ants:measure "SurfaceAreaInMillimetersSquared" ;
+    ants:structure "ctx-rh-temporalpole" ;
+    ants:structure_id 2033 ;
+    ants:structure_id_freesurfer 2033 ;
+    ants:structure_id_neuromorphometrics 2033 ;
     ants:unit "mm^2" .
 
 ants:DataElement rdfs:subClassOf nidm:DataElement .
