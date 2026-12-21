@@ -354,7 +354,8 @@ def _describe_software(nidmdoc, agent, name, version):
 
 
 def add_seg_data(nidmdoc,subjid,stats_entity_id, add_to_nidm=False, forceagent=False,
-                 acq_filename=None, ants_version=None, software_versions=()):
+                 acq_filename=None, ants_version=None, software_versions=(),
+                 label_protocol=None):
     '''
     WIP: this function creates a NIDM file of brain volume data and if user supplied a NIDM-E file it will add brain volumes to the
     NIDM-E file for the matching subject ID
@@ -454,6 +455,18 @@ def add_seg_data(nidmdoc,subjid,stats_entity_id, add_to_nidm=False, forceagent=F
 
     # add association between ANTSStatsCollection and computation activity
     nidmdoc.add((URIRef(stats_entity_id.uri),Constants.PROV['wasGeneratedBy'],software_activity))
+
+    # Which label protocol numbered this subject's segmentation, and so which
+    # of ants_cde.ttl's per-protocol structure ids applies to these stats. The
+    # shared vocabulary's bare ants:structure_id is the FreeSurfer number
+    # whatever protocol ran, so without this a reader joining on it silently
+    # gets the wrong structure for a Neuromorphometrics-numbered segmentation.
+    if label_protocol is not None:
+        ants_ns = Namespace(Constants.ANTS)
+        nidmdoc.add((software_activity, ants_ns["label_protocol"],
+                     Literal(label_protocol)))
+        nidmdoc.add((software_activity, ants_ns["structure_id_property"],
+                     ants_ns[f"structure_id_{label_protocol}"]))
 
     # get project uuid from NIDM doc and make association with software_activity
     query = """
@@ -676,7 +689,8 @@ def main():
 
         # add seg data to new NIDM file
         add_seg_data(nidmdoc=nidmdoc,subjid=args.subjid,stats_entity_id=e.identifier,
-                     ants_version=args.ants_version, software_versions=args.software_versions)
+                     ants_version=args.ants_version, software_versions=args.software_versions,
+                     label_protocol=args.label_protocol)
 
         #serialize NIDM file
         print("Writing NIDM file...")
@@ -709,7 +723,8 @@ def main():
             add_seg_data(nidmdoc=nidmdoc,subjid=args.subjid,stats_entity_id=e.identifier,
                          add_to_nidm=True, forceagent=args.forcenidm is not False,
                          acq_filename=args.acq_filename,
-                         ants_version=args.ants_version, software_versions=args.software_versions)
+                         ants_version=args.ants_version, software_versions=args.software_versions,
+                         label_protocol=args.label_protocol)
         except SubjectLookupError as err:
             print("ERROR: %s" % err, file=sys.stderr)
             sys.exit(1)

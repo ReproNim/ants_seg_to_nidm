@@ -128,6 +128,53 @@ def _neuromorphometrics_labels():
     return _neuromorphometrics_cache
 
 
+_structure_ids_cache = None
+
+
+def structure_ids_by_protocol(structure):
+    """The label id each protocol gives ``structure``, keyed by protocol.
+
+    ``ants_cde.ttl`` is one vocabulary shared by every protocol, so a single
+    ``structure_id`` on an entry can only be right for one of them. Both label
+    tables use the same spelling for a structure (that is what keeps a
+    structure on one CDE), so inverting them gives the id each protocol uses.
+
+    Above ``_CORTICAL_ID_FLOOR`` the Neuromorphometrics protocol reads the
+    FreeSurfer table, so a cortical structure has the same id under both and
+    both are reported. A structure only one protocol names reports only that
+    one, and an unknown structure reports nothing rather than a guess.
+
+    Returns
+    -------
+    dict
+        ``{protocol: int}``, missing a protocol that does not name it; empty
+        for a structure neither table carries.
+    """
+    global _structure_ids_cache
+    if _structure_ids_cache is None:
+        freesurfer = {}
+        for id, name in list(_freesurfer_lut().items()) + list(_UNLISTED.items()):
+            # The LUT has no repeated names (checked against the shipped file),
+            # so the first id wins only in the impossible case.
+            freesurfer.setdefault(name, int(id))
+        neuromorphometrics = {}
+        for id, name in _neuromorphometrics_labels().items():
+            neuromorphometrics.setdefault(name, int(id))
+
+        table = {}
+        for name, id in freesurfer.items():
+            entry = {FREESURFER: id}
+            if id >= _CORTICAL_ID_FLOOR:
+                # Identical in both protocols, so say so rather than leaving a
+                # reader to infer it from the absence of the property.
+                entry[NEUROMORPHOMETRICS] = id
+            table[name] = entry
+        for name, id in neuromorphometrics.items():
+            table.setdefault(name, {})[NEUROMORPHOMETRICS] = id
+        _structure_ids_cache = table
+    return dict(_structure_ids_cache.get(structure, {}))
+
+
 def get_id_to_struct(id, protocol=FREESURFER):
     """Resolve a segmentation label id to a structure name.
 
@@ -515,6 +562,14 @@ def create_cde_graph(restrict_to=None):
                 g.add((ants[antsid], nidm["hasLaterality"], rl.Literal(item)))
             else:
                 g.add((ants[antsid], ants[subkey], rl.Literal(item)))
+            # The bare structure_id above is the FreeSurfer number whatever
+            # protocol produced the statistics, so a reader joining a
+            # Neuromorphometrics-numbered segmentation on it gets the wrong
+            # structure. Carry the id each protocol actually uses beside it;
+            # the subject's own nidm.ttl says which one applies to that run.
+            if subkey == "structure":
+                for protocol, id in structure_ids_by_protocol(item).items():
+                    g.add((ants[antsid], ants[f"structure_id_{protocol}"], rl.Literal(id)))
     return g
 
 
